@@ -1,6 +1,36 @@
 {
   "searches": [
     {
+      "id": "20261130-184528_odontologos-16-barrios-lima-peru",
+      "query": "odontólogos · 16 barrios Lima Perú",
+      "date": "20261130-184528",
+      "date_label": "2026-11-30 18:45 (America/Buenos_Aires)",
+      "n_raw": 1945,
+      "n_limpio": 202,
+      "rubro": "odontólogos",
+      "barrios": [],
+      "lugares": [
+        "Cercado de Lima, Lima, Perú",
+        "Ancón, Lima, Perú",
+        "Ate, Lima, Perú",
+        "Barranco, Lima, Perú",
+        "Breña, Lima, Perú",
+        "Carabayllo, Lima, Perú",
+        "Chaclacayo, Lima, Perú",
+        "Chorrillos, Lima, Perú",
+        "Cieneguilla, Lima, Perú",
+        "Comas, Lima, Perú",
+        "El Agustino, Lima, Perú",
+        "Independencia, Lima, Perú",
+        "Jesús María, Lima, Perú",
+        "La Molina, Lima, Perú",
+        "La Victoria, Lima, Perú",
+        "Lince, Lima, Perú"
+      ],
+      "pais": "Perú",
+      "file": "20261130-184528_odontologos-16-barrios-lima-peru.json"
+    },
+    {
       "id": "20261130-140949_odontologos-1-ciudad-argentina",
       "query": "odontólogos · 1 ciudad Argentina",
       "date": "20261130-140949",
