@@ -1,6 +1,21 @@
 {
   "searches": [
     {
+      "id": "20261130-140949_odontologos-1-ciudad-argentina",
+      "query": "odontólogos · 1 ciudad Argentina",
+      "date": "20261130-140949",
+      "date_label": "2026-11-30 14:09 (America/Buenos_Aires)",
+      "n_raw": 118,
+      "n_limpio": 21,
+      "rubro": "odontólogos",
+      "barrios": [],
+      "lugares": [
+        "Mar del Plata, Buenos Aires, Argentina"
+      ],
+      "pais": "Argentina",
+      "file": "20261130-140949_odontologos-1-ciudad-argentina.json"
+    },
+    {
       "id": "20261126-001042_odontologos-31-ciudades-argentina",
       "query": "odontólogos · 31 ciudades Argentina",
       "date": "20261126-001042",
