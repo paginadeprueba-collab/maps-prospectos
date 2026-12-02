@@ -1,6 +1,27 @@
 {
   "searches": [
     {
+      "id": "20261202-183710_odontologos-8-barrios-caba",
+      "query": "odontólogos · 8 barrios CABA",
+      "date": "20261202-183710",
+      "date_label": "2026-12-02 18:37 (America/Buenos_Aires)",
+      "n_raw": 930,
+      "n_limpio": 129,
+      "rubro": "odontólogos",
+      "barrios": [
+        "Flores",
+        "Floresta",
+        "Villa Luro",
+        "Liniers",
+        "Mataderos",
+        "Villa Devoto",
+        "Villa del Parque",
+        "Villa Santa Rita"
+      ],
+      "lugares": [],
+      "file": "20261202-183710_odontologos-8-barrios-caba.json"
+    },
+    {
       "id": "20261130-190501_piscinas-48-barrios-caba",
       "query": "piscinas · 48 barrios CABA",
       "date": "20261130-190501",

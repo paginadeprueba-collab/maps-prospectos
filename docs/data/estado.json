@@ -1,7 +1,3 @@
 {
-  "status": "in_progress",
-  "query": "odontólogos · 8 barrios CABA",
-  "started_at": "2026-12-02T18:35:20-03:00",
-  "started_at_label": "2026-12-02 18:35 (America/Buenos_Aires)",
-  "started_at_epoch": 1796247320
+  "status": "idle"
 }
