@@ -1,6 +1,32 @@
 {
   "searches": [
     {
+      "id": "20261209-194720_inmobiliarias-13-barrios-caba",
+      "query": "inmobiliarias · 13 barrios CABA",
+      "date": "20261209-194720",
+      "date_label": "2026-12-09 19:47 (America/Buenos_Aires)",
+      "n_raw": 1122,
+      "n_limpio": 83,
+      "rubro": "inmobiliarias",
+      "barrios": [
+        "Flores",
+        "Floresta",
+        "Villa Luro",
+        "Mataderos",
+        "Liniers",
+        "Villa Devoto",
+        "Villa del Parque",
+        "Villa Santa Rita",
+        "Monte Castro",
+        "Vélez Sársfield",
+        "Versalles",
+        "Villa Real",
+        "Agronomía"
+      ],
+      "lugares": [],
+      "file": "20261209-194720_inmobiliarias-13-barrios-caba.json"
+    },
+    {
       "id": "20261202-183710_odontologos-8-barrios-caba",
       "query": "odontólogos · 8 barrios CABA",
       "date": "20261202-183710",

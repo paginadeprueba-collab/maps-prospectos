@@ -1,7 +1,3 @@
 {
-  "status": "in_progress",
-  "query": "inmobiliarias · 13 barrios CABA",
-  "started_at": "2026-12-09T19:45:45-03:00",
-  "started_at_label": "2026-12-09 19:45 (America/Buenos_Aires)",
-  "started_at_epoch": 1796856345
+  "status": "idle"
 }
