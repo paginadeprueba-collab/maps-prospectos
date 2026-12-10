@@ -945,7 +945,7 @@
 
   <script src="ejemplo/codec.js?v=20261118a"></script>
   <script src="ejemplo/hogar.js?v=20261123b"></script>
-  <script src="ejemplo/grupos-extra.js?v=20261124v"></script>
+  <script src="ejemplo/grupos-extra.js?v=20261210a"></script>
   <script src="ejemplo/resenas.js?v=20261116d"></script>
   <script src="latam.js?v=20261123c"></script>
   <script>
@@ -2366,10 +2366,12 @@
       hogar: waMensajeBase(WA_FUNCIONES.hogar),
       salud: waMensajeBase(WA_FUNCIONES.salud),
       legal: waMensajeBase(WA_FUNCIONES.legal),
-      otros: waMensajeBase(WA_FUNCIONES.otros)
+      otros: waMensajeBase(WA_FUNCIONES.otros),
+      concesionaria: waMensajeBase("un sitio de concesionaria con catálogo de vehículos, filtros, comparador y consultas comerciales por WhatsApp")
     };
-    const WA_GRUPO_PLANTILLA = { hogar: "hogar", constructora: "hogar", odontologia: "salud", psicologia: "salud", juridico: "legal" };
+    const WA_GRUPO_PLANTILLA = { hogar: "hogar", constructora: "hogar", odontologia: "salud", psicologia: "salud", juridico: "legal", concesionaria: "concesionaria" };
     const WA_ALIAS = {
+      concesionaria: ["concesionaria", "concesionarias", "concesionario", "concesionarios", "agencia de autos", "agencias de autos", "agencia automotriz", "venta de autos", "compraventa de autos", "autos usados", "automotores", "dealer", "car dealer", "venta de vehiculos"],
       legal: ["inmobiliaria", "inmobiliarias", "inmobiliario", "corredor inmobiliario", "abogado", "abogados", "abogada", "abogadas", "juridico", "estudio juridico", "estudio de abogados", "bufete", "despacho de abogados", "asesoria legal", "asesoria juridica", "servicios legales", "escribano", "escribania", "notario", "notaria"],
       salud: ["odontologo", "odontologos", "odontologa", "odontologia", "dentista", "dentistas", "clinica dental", "consultorio odontologico", "consultorio dental", "ortodoncia", "ortodoncista", "implantes dentales", "estetica dental", "psicologo", "psicologos", "psicologa", "psicologia", "psicoterapeuta", "psicoterapia", "psicoanalista", "salud mental", "kinesiologo", "kinesiologia", "fisioterapia", "fisiatra", "medico", "medica", "medicos", "medicas", "consultorio medico", "clinica", "salud", "estetica", "cirugia estetica", "centro de estetica", "pediatra", "nutricionista", "dermatologo", "traumatologo", "cardiologo", "ginecologo", "oftalmologo"],
       hogar: ["plomero", "plomeros", "plomeria", "gasista", "gasistas", "electricista", "electricistas", "pintor", "pintores", "constructora", "constructoras", "construccion", "arquitecto", "arquitectos", "arquitectura", "reformas", "albanil", "albaniles", "cerrajero", "cerrajeria", "fontanero", "fontaneros", "fontaneria", "destapaciones", "destape", "gasfiter", "gasfiteria", "jardinero", "jardineria", "fumigador", "fumigacion", "herrero", "herreria", "carpintero", "carpinteria", "aire acondicionado", "climatizacion", "techista", "impermeabilizacion", "mantenimiento del hogar", "servicios del hogar", "hogar"]
@@ -2409,6 +2411,7 @@
         (typeof rubroDeBusqueda === "function") ? rubroDeBusqueda() : ""
       ];
       const t = waNormTexto(partes.filter(Boolean).join(" "));
+      if (waHayAlias(t, WA_ALIAS.concesionaria)) return "concesionaria";
       if (waHayAlias(t, WA_ALIAS.legal)) return "legal";
       if (waHayAlias(t, WA_ALIAS.salud)) return "salud";
       if (waHayAlias(t, WA_ALIAS.hogar)) return "hogar";
