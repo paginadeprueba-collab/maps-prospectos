@@ -143,9 +143,51 @@
     }]
   });
 
+
+
+  /* Concesionarias: payload propio y plantilla independiente. No reutiliza el contenido de hogar. */
+  var concesionaria = {
+    id: "concesionaria",
+    titulo: "Concesionarias",
+    paginas: ["ejemplo/concesionaria.html"],
+    alias: ["concesionaria", "concesionarias", "concesionario", "concesionarios", "concesionario de automoviles", "concesionario volkswagen", "concesionario de camiones", "compraventa de automoviles", "concesionaria de vehiculos de powersports", "consecionaria de vehiculos de powersports", "agencia de autos", "agencias de autos", "agencia automotriz", "agencias automotrices", "venta de autos", "venta de automoviles", "compraventa de autos", "autos usados", "automotores", "dealer", "car dealer", "venta de vehiculos", "vehiculos usados"],
+    payload: function (prospect, ctx) {
+      var p = prospect || {}, c = ctx || {};
+      var cat = normTxt(p.categoria), bus = normTxt(c.rubro), nom = normTxt(p.nombre);
+      var aliases = this.alias;
+      var categoriaConcesionaria = /(^| )(concesionario|concesionaria|consecionaria|compraventa)( |$)/.test(cat);
+      if (!(coincide(cat, aliases) || categoriaConcesionaria || (!cat && coincide(bus, aliases)) || (!cat && !bus && coincide(nom, aliases)))) return null;
+      var nombre = String(p.nombre || "").trim().slice(0, 140);
+      var direccion = String(p.direccion || "").trim().slice(0, 180);
+      var telefono = String(p.telefono || "").trim();
+      var waRaw = String(p.whatsapp || "").trim();
+      var waMatch = waRaw.match(/wa\.me\/(\d+)/i);
+      var digits = (waMatch ? waMatch[1] : (waRaw || telefono)).replace(/\D/g, "");
+      if (digits && digits.indexOf("00") === 0) digits = digits.slice(2);
+      if (digits && digits.indexOf("549") !== 0 && digits.indexOf("54") !== 0 && digits.length === 10) digits = "549" + digits;
+      var o = { k: "con" };
+      if (nombre) o.n = nombre;
+      if (direccion) o.a = direccion;
+      if (telefono) o.p = telefono.slice(0, 60);
+      if (digits) o.w = digits;
+      var zona = String(p.zona || "").trim();
+      if (!zona && direccion) {
+        var partes = direccion.split(",").map(function (x) { return x.trim(); }).filter(Boolean);
+        if (partes.length > 1) zona = partes[partes.length - 2];
+      }
+      if (zona) o.b = zona.slice(0, 40);
+      var rating = parseFloat(String(p.rating || "").replace(",", "."));
+      if (isFinite(rating) && rating > 0) o.s = Math.round(rating * 10) / 10;
+      var cant = parseInt(String(p.reseñas != null ? p.reseñas : p.resenas || "").replace(/[^\d]/g, ""), 10);
+      if (isFinite(cant) && cant > 0) o.v = cant;
+      return o;
+    }
+  };
+
   root.EjemploGrupos = root.EjemploGrupos || {};
   root.EjemploGrupos.psicologia = psicologia;
   root.EjemploGrupos.constructora = constructora;
   root.EjemploGrupos.juridico = juridico;
   root.EjemploGrupos.odontologia = odontologia;
+  root.EjemploGrupos.concesionaria = concesionaria;
 })(typeof window !== "undefined" ? window : globalThis);
