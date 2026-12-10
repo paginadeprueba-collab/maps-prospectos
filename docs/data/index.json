@@ -1,6 +1,37 @@
 {
   "searches": [
     {
+      "id": "20261210-023647_concesionario-de-autos-18-barrios-caba",
+      "query": "Concesionario de autos · 18 barrios CABA",
+      "date": "20261210-023647",
+      "date_label": "2026-12-10 02:36 (America/Buenos_Aires)",
+      "n_raw": 485,
+      "n_limpio": 72,
+      "rubro": "Concesionario de autos",
+      "barrios": [
+        "Flores",
+        "Floresta",
+        "Villa Luro",
+        "Liniers",
+        "Mataderos",
+        "Villa del Parque",
+        "Villa Santa Rita",
+        "Monte Castro",
+        "Vélez Sársfield",
+        "Versalles",
+        "Agronomía",
+        "Villa Real",
+        "Parque Chas",
+        "Villa Ortúzar",
+        "La Paternal",
+        "Villa General Mitre",
+        "Villa Pueyrredón",
+        "Parque Avellaneda"
+      ],
+      "lugares": [],
+      "file": "20261210-023647_concesionario-de-autos-18-barrios-caba.json"
+    },
+    {
       "id": "20261209-194720_inmobiliarias-13-barrios-caba",
       "query": "inmobiliarias · 13 barrios CABA",
       "date": "20261209-194720",
