@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Muestra de sitio web para concesionaria. Explorá vehículos, compará características y consultá por WhatsApp.">
+<meta name="theme-color" content="#111315">
+<title>Concesionaria | Encontrá tu próximo auto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111315;--ink2:#191d20;--paper:#f4f3ef;--white:#fff;--muted:#777d80;--line:#deded8;--accent:#d5ff45;--accent2:#b8e82b;--radius:18px;--shadow:0 18px 50px rgba(17,19,21,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}.wrap{width:min(1200px,calc(100% - 44px));margin:auto}.demo-bar{background:#252a2d;color:#d9ddda;text-align:center;padding:8px 14px;font-size:11px;letter-spacing:.07em}.demo-bar b{color:var(--accent);font-weight:700}.header{position:sticky;top:0;z-index:50;background:rgba(17,19,21,.96);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.09)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.12em;font-size:17px}.brand-mark{width:31px;height:31px;border:2px solid var(--accent);border-radius:9px;display:grid;place-items:center;color:var(--accent);font-size:15px}.navlinks{display:flex;align-items:center;gap:30px;color:#c8ccca;font-size:13px}.navlinks a:hover{color:var(--accent)}.nav-actions{display:flex;align-items:center;gap:10px}.btn{border:0;border-radius:999px;padding:13px 19px;font-size:12px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:.2s}.btn-primary{background:var(--accent);color:#111}.btn-primary:hover{background:#e4ff83;transform:translateY(-1px)}.btn-outline{border:1px solid rgba(255,255,255,.25);color:#fff;background:transparent}.btn-outline:hover{border-color:var(--accent);color:var(--accent)}.menu-toggle{display:none;background:none;border:0;color:#fff;font-size:25px}.hero{background:#111315;color:#fff;position:relative;overflow:hidden;min-height:620px;display:flex;align-items:center}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,13,.96) 0%,rgba(10,12,13,.82) 40%,rgba(10,12,13,.15) 100%),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=88') center 54%/cover no-repeat;opacity:.98}.hero:after{content:"";position:absolute;inset:auto 0 0;height:140px;background:linear-gradient(transparent,#111315)}.hero-content{position:relative;z-index:2;padding:80px 0 120px;max-width:680px}.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--accent);font-weight:700;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";height:1px;width:27px;background:var(--accent)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(44px,6vw,76px);line-height:.99;letter-spacing:-.065em;margin:22px 0 20px;font-weight:800}h1 span{color:var(--accent)}.hero-copy{font-size:16px;line-height:1.7;color:#c9ceca;max-width:500px;margin-bottom:30px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}.hero-note{margin-top:48px;color:#aab0ad;font-size:11px;letter-spacing:.04em}.hero-note strong{color:#fff}.quick-search{position:relative;z-index:5;margin-top:-58px}.search-panel{background:#fff;border-radius:20px;padding:21px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}.field label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#777d80;font-weight:700;margin:0 0 8px}.field input,.field select{min-width:0;width:100%;height:47px;border:1px solid #e2e3de;border-radius:10px;padding:0 13px;background:#fbfbf9;color:#202426;outline:none;font-size:13px}.field input:focus,.field select:focus{border-color:#a7c83b;box-shadow:0 0 0 3px rgba(213,255,69,.2)}.search-submit{height:47px;white-space:nowrap}.section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}.section-kicker{font-size:10px;color:#6f7777;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:12px}.section h2{font-size:clamp(30px,4vw,45px);line-height:1.08;letter-spacing:-.055em;margin:0}.section-sub{color:#747b7a;max-width:430px;line-height:1.65;font-size:13px;margin:0}.text-link{font-size:12px;font-weight:700;border-bottom:1px solid var(--ink);padding-bottom:5px;white-space:nowrap}.text-link:hover{color:#718d12;border-color:#718d12}.stock-section{padding-top:72px}.stock-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:28px 0 18px;padding-bottom:15px;border-bottom:1px solid var(--line)}.stock-count{font-size:12px;color:#747b7a}.stock-count strong{color:var(--ink)}.toolbar-right{display:flex;align-items:center;gap:10px}.toolbar-right select{border:1px solid var(--line);border-radius:9px;background:transparent;padding:10px 12px;font-size:12px}.view-toggle{border:1px solid var(--line);border-radius:9px;padding:8px 10px;background:transparent;cursor:pointer}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.chip{border:1px solid #d8dad3;background:transparent;padding:8px 13px;border-radius:99px;font-size:11px;color:#555d5b;cursor:pointer}.chip.active,.chip:hover{background:var(--ink);border-color:var(--ink);color:#fff}.car-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.car-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid #e8e8e2;transition:.25s;position:relative}.car-card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(18,22,21,.09)}.car-image{height:220px;position:relative;overflow:hidden;background:#d9d9d5}.car-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.car-card:hover .car-image img{transform:scale(1.045)}.car-tag{position:absolute;top:14px;left:14px;background:var(--accent);color:#151819;font-size:9px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;padding:7px 10px;border-radius:5px}.heart{position:absolute;right:13px;top:12px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.93);font-size:17px;cursor:pointer}.heart.saved{background:var(--accent)}.heart:focus-visible,.card-cta:focus-visible,.btn:focus-visible,.chip:focus-visible,.modal-close:focus-visible{outline:3px solid #8baa1d;outline-offset:3px}.car-card:focus-within{box-shadow:0 0 0 2px rgba(142,173,30,.25)}.car-info{padding:18px}.car-brand{font-size:9px;text-transform:uppercase;letter-spacing:.15em;color:#828987;font-weight:700;margin-bottom:6px}.car-title{font-family:Manrope,sans-serif;font-size:19px;font-weight:800;letter-spacing:-.04em;margin:0 0 13px}.car-specs{display:flex;gap:13px;flex-wrap:wrap;color:#6e7674;font-size:10px;padding-bottom:15px;border-bottom:1px solid #eeeeea}.spec{display:flex;align-items:center;gap:5px}.car-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:14px;gap:10px}.price-label{font-size:9px;color:#8b918e;text-transform:uppercase;letter-spacing:.1em}.price{font-family:Manrope,sans-serif;font-weight:800;font-size:16px;margin-top:3px}.card-cta{width:38px;height:38px;border-radius:50%;background:#171b1d;color:#fff;display:grid;place-items:center;font-size:18px;border:0;cursor:pointer}.card-cta:hover{background:var(--accent);color:#111}.empty-state{grid-column:1/-1;text-align:center;padding:60px 20px;background:#fff;border-radius:16px;color:#707875}.benefits{background:#171b1d;color:#fff;padding:78px 0}.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:42px}.benefit{border-top:1px solid #414747;padding-top:20px}.benefit-icon{color:var(--accent);font-size:22px;margin-bottom:20px}.benefit h3{font-size:16px;margin:0 0 9px}.benefit p{font-size:12px;color:#aeb5b1;line-height:1.65;margin:0}.trade-section{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.trade-visual{min-height:410px;border-radius:18px;overflow:hidden;position:relative;background:url('https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1100&q=85') center/cover}.trade-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.48),transparent 60%)}.trade-stamp{position:absolute;z-index:1;bottom:24px;left:24px;color:#fff;font-family:Manrope,sans-serif;font-size:25px;font-weight:800;max-width:260px;letter-spacing:-.04em}.trade-copy h2{font-size:clamp(32px,4vw,47px);letter-spacing:-.055em;line-height:1.05;margin-bottom:16px}.trade-copy p{font-size:13px;line-height:1.7;color:#727a77}.trade-steps{display:grid;gap:13px;margin:26px 0}.trade-step{display:flex;gap:13px;align-items:center;font-size:12px;color:#333b38}.step-num{width:29px;height:29px;border-radius:50%;background:#e5e8dc;display:grid;place-items:center;font-size:11px;font-weight:800}.dark-btn{background:#171b1d;color:#fff}.dark-btn:hover{background:#30383a}.finance-section{background:#e8e9e2}.finance-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.finance-copy h2{font-size:clamp(32px,4vw,46px);letter-spacing:-.055em;line-height:1.05;margin-bottom:15px}.finance-copy p{font-size:13px;line-height:1.7;color:#727a77}.finance-card{background:#fff;padding:27px;border-radius:18px;box-shadow:0 14px 36px rgba(20,25,20,.06)}.finance-card h3{font-size:18px;margin-bottom:6px}.finance-card>p{font-size:11px;color:#7c8480;margin-bottom:22px}.finance-inputs{display:grid;grid-template-columns:1fr 1fr;gap:13px}.finance-inputs label{font-size:10px;color:#747b77;display:block;margin-bottom:7px}.finance-inputs input,.finance-inputs select{width:100%;height:43px;border:1px solid #e1e4dc;border-radius:8px;padding:0 10px;background:#fbfcf9}.finance-result{background:#171b1d;color:#fff;border-radius:12px;padding:18px;margin-top:18px}.finance-result small{font-size:10px;color:#aeb6b1}.finance-result strong{display:block;font:800 27px Manrope,sans-serif;color:var(--accent);margin-top:5px}.finance-result em{font-size:10px;color:#aeb6b1;font-style:normal;display:block;margin-top:8px;line-height:1.5}.trust-section{padding:90px 0}.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.trust-panel{background:#171b1d;color:#fff;border-radius:18px;padding:34px}.trust-panel h3{font-size:23px;line-height:1.15;letter-spacing:-.04em;margin-bottom:22px}.trust-list{display:grid;gap:16px}.trust-item{display:flex;gap:12px;font-size:12px;color:#c4cbc6;line-height:1.5}.check{color:var(--accent);font-weight:800}.trust-copy h2{font-size:clamp(31px,4vw,45px);letter-spacing:-.055em;line-height:1.05}.trust-copy p{font-size:13px;color:#737b77;line-height:1.7}.trust-note{font-size:10px;color:#818984;margin-top:18px}.contact-section{background:#171b1d;color:#fff;padding:76px 0}.contact-wrap{display:flex;justify-content:space-between;align-items:center;gap:30px}.contact-wrap h2{font-size:clamp(32px,4vw,47px);letter-spacing:-.055em;line-height:1.05;margin:12px 0}.contact-wrap p{font-size:13px;color:#aeb6b1;margin:0}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}.footer{background:#101314;color:#aab1ad;padding:30px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:10px}.footer .brand{color:#fff}.footer-note{max-width:560px;line-height:1.6;text-align:right}.modal-backdrop{position:fixed;inset:0;z-index:100;background:rgba(7,9,10,.72);display:none;align-items:center;justify-content:center;padding:20px}.modal-backdrop.open{display:flex}.modal{background:#f8f8f4;border-radius:18px;width:min(820px,100%);max-height:90vh;overflow:auto;position:relative}.modal-close{position:absolute;right:14px;top:14px;z-index:2;width:38px;height:38px;border:0;border-radius:50%;background:#fff;font-size:22px;cursor:pointer}.modal-content{display:grid;grid-template-columns:1.1fr 1fr}.modal-image{min-height:390px;background:#ddd}.modal-image img{width:100%;height:100%;object-fit:cover}.modal-details{padding:36px 30px}.modal-details h2{font-size:27px;letter-spacing:-.05em;margin:8px 0 14px}.modal-details p{font-size:12px;color:#717976;line-height:1.6}.modal-specs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.modal-spec{background:#edeee8;padding:12px;border-radius:9px}.modal-spec small{display:block;color:#828a84;font-size:9px;text-transform:uppercase;margin-bottom:5px}.modal-spec b{font-size:12px}.notice{font-size:10px!important;background:#edeee8;padding:11px;border-radius:8px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#171b1d;color:#fff;padding:13px 18px;border-radius:99px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:150;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}.mobile-filter{display:none}
+@media(max-width:900px){.navlinks{gap:16px}.search-panel{grid-template-columns:repeat(2,1fr)}.search-submit{grid-column:span 2}.car-grid{grid-template-columns:repeat(2,1fr)}.benefit-grid{grid-template-columns:repeat(2,1fr)}.trade-section,.finance-wrap,.trust-grid{gap:32px}.hero{min-height:570px}}
+@media(max-width:900px){.search-panel{grid-template-columns:repeat(3,1fr)}.search-submit{grid-column:span 3}}@media(max-width:650px){.wrap{width:min(100% - 30px,1200px)}.nav{height:65px}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:#171b1d;padding:20px 22px 24px;flex-direction:column;align-items:flex-start;border-top:1px solid #333}.navlinks.open{display:flex}.nav-actions .btn{display:none}.menu-toggle{display:block}.brand{font-size:15px}.hero{min-height:600px}.hero:before{background:linear-gradient(90deg,rgba(10,12,13,.94),rgba(10,12,13,.48)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85') 58% center/cover}.hero-content{padding:70px 0 105px}.hero-copy{font-size:14px}.quick-search{margin-top:-48px}.search-panel{grid-template-columns:1fr 1fr;padding:15px;gap:10px}.field:first-child{grid-column:span 2}.search-submit{grid-column:span 2}.section{padding:67px 0}.section-head{display:block}.section-sub{margin-top:13px}.section-head .text-link{display:inline-block;margin-top:18px}.car-grid{grid-template-columns:1fr;gap:13px}.car-image{height:225px}.stock-toolbar{align-items:flex-start;flex-direction:column}.toolbar-right{width:100%;justify-content:space-between}.benefit-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.trade-section,.finance-wrap,.trust-grid{grid-template-columns:1fr;gap:26px}.trade-visual{min-height:300px;order:2}.trade-copy{order:1}.finance-card{padding:20px}.trust-panel{padding:25px}.contact-wrap{display:block}.contact-actions{margin-top:22px}.footer-row{align-items:flex-start;flex-direction:column}.footer-note{text-align:left}.modal-content{grid-template-columns:1fr}.modal-image{min-height:230px;height:230px}.modal-details{padding:24px}.modal-details h2{font-size:23px}.demo-bar{font-size:9px}.section-kicker{font-size:9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+ .field input[type=number]::-webkit-inner-spin-button{opacity:1}.filter-hint{font-size:11px;color:#747b7a;margin:-8px 0 18px}.modal-details .notice{background:#f0f1eb;border-left:3px solid #b8d83a;padding:11px 13px;border-radius:0 8px 8px 0;font-size:11px;line-height:1.55;color:#59615d}.modal-details .modal-actions{display:grid;gap:9px;margin-top:18px}.modal-details .modal-actions .btn{width:100%}.modal-details .features-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 18px;padding:0;list-style:none}.modal-details .features-list li{font-size:11px;background:#f1f2ed;border-radius:7px;padding:9px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:650px){.modal-details .features-list{grid-template-columns:1fr 1fr}}
+.compare-panel{margin:20px 0 24px;background:#fff;border:1px solid #e0e2dc;border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(17,19,21,.06)}
+.compare-panel[hidden]{display:none}.compare-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px}
+.compare-head b{display:block;font:800 16px Manrope,sans-serif}.compare-head span{display:block;color:#777d80;font-size:11px;margin-top:4px}
+.compare-clear{border:0;background:transparent;color:#59615d;text-decoration:underline;font-size:11px;cursor:pointer}
+.compare-table-wrap{overflow-x:auto}.compare-table{width:100%;border-collapse:collapse;min-width:520px;font-size:12px}
+.compare-table th,.compare-table td{padding:11px 12px;border-bottom:1px solid #e8e9e4;text-align:left;vertical-align:top}
+.compare-table th{font-family:Manrope,sans-serif;font-size:12px}.compare-table td:first-child{color:#737b77;font-weight:700;width:135px}
+.compare-check{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:10px;color:#5d6561;cursor:pointer}
+.compare-check input{accent-color:#9ab72c;width:14px;height:14px}
+.car-card .card-cta{min-width:42px}.car-card .compare-check{margin:12px 0 0}
+.stock-toolbar{flex-wrap:wrap}
+.modal-details .action-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.modal-details .action-grid .btn{width:100%;font-size:11px;padding:12px 10px}
+.modal-details .action-grid .btn:last-child{grid-column:1/-1}
+.modal-details .contact-explain{font-size:10px;color:#737b77;line-height:1.5;margin:10px 0 0}
+.faq-section{background:#e9eae4;padding:76px 0}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:start}
+.faq-list details{background:#fff;border-radius:12px;padding:17px 19px;margin-bottom:10px}
+.faq-list summary{font:700 13px Manrope,sans-serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";font-size:18px;color:#7e9d20}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list p{font-size:12px;color:#68706c;line-height:1.65;margin:12px 0 0}
+@media(max-width:900px){.search-panel{grid-template-columns:repeat(3,1fr)}.search-submit{grid-column:span 3}}
+@media(max-width:650px){.compare-panel{padding:13px}.compare-head{align-items:flex-start}.compare-head b{font-size:14px}.modal-details .action-grid{grid-template-columns:1fr}.modal-details .action-grid .btn:last-child{grid-column:auto}.faq-section{padding:58px 0}.faq-grid{grid-template-columns:1fr;gap:20px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><b>PROYECTO DEMOSTRATIVO</b> · Marca, inventario, precios y datos ilustrativos; no representa una concesionaria real.</div>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="Vértice Motor inicio"><span class="brand-mark">V</span> VÉRTICE <span style="color:var(--accent)">MOTOR</span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#stock">Vehículos</a><a href="#preguntas">Preguntas</a><a href="#usado">Tasá tu usado</a><a href="#financiacion">Financiación</a><a href="#nosotros">La experiencia</a>
+    </nav>
+    <div class="nav-actions"><a class="btn btn-outline" href="#stock">Ver inventario ↗</a><button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navlinks">☰</button></div>
+  </div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap hero-content">
+  <div class="eyebrow">Elegí con información. Comprá con confianza.</div>
+  <h1>Tu próximo auto.<br><span>Una mejor decisión.</span></h1>
+  <p class="hero-copy">Explorá vehículos, compará versiones y encontrá la opción que acompaña tu próximo camino. Una experiencia clara desde la primera búsqueda.</p>
+  <div class="hero-buttons"><a class="btn btn-primary" href="#stock">Explorar vehículos <span>↗</span></a><a class="btn btn-outline" href="#usado">Quiero entregar mi usado</a></div>
+  <div class="hero-note"><strong>VÉRTICE MOTOR</strong> &nbsp;·&nbsp; Concesionaria multimarca · Sitio de demostración</div>
+ </div>
+</section>
+<div class="wrap quick-search">
+ <form class="search-panel" id="searchForm">
+  <div class="field"><label for="q">Buscar por modelo</label><input id="q" type="search" placeholder="Ej. Corolla, Amarok, 208"></div>
+  <div class="field"><label for="brandFilter">Marca</label><select id="brandFilter"><option value="">Todas las marcas</option><option>Toyota</option><option>Volkswagen</option><option>Ford</option><option>Jeep</option><option>Peugeot</option><option>Honda</option></select></div>
+  <div class="field"><label for="yearFilter">Año desde</label><select id="yearFilter"><option value="">Cualquier año</option><option value="2022">2022</option><option value="2020">2020</option><option value="2018">2018</option><option value="2015">2015</option></select></div>
+  <div class="field"><label for="typeFilter">Tipo</label><select id="typeFilter"><option value="">Todos</option><option value="SUV">SUV</option><option value="Sedán">Sedán</option><option value="Hatchback">Hatchback</option><option value="Pickup">Pickup</option></select></div>
+  <div class="field"><label for="minKm">Km desde</label><input id="minKm" type="number" min="0" step="1000" inputmode="numeric" placeholder="Ej. 20.000"></div>
+  <div class="field"><label for="maxKm">Km hasta</label><input id="maxKm" type="number" min="0" step="1000" inputmode="numeric" placeholder="Ej. 80.000"></div>
+  <div class="field"><label for="fuelFilter">Combustible</label><select id="fuelFilter"><option value="">Todos</option><option>Nafta</option><option>Diésel</option></select></div>
+  <div class="field"><label for="gearFilter">Transmisión</label><select id="gearFilter"><option value="">Todas</option><option>Manual</option><option>Automática</option></select></div>
+  <button class="btn btn-primary search-submit" type="submit">Buscar vehículos →</button>
+ </form>
+</div>
+<section class="section stock-section" id="stock">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="section-kicker">Inventario de demostración</div><h2>Encontrá el que<br>va con vos.</h2></div>
+   <p class="section-sub">Un catálogo pensado para comparar rápido: información esencial a la vista y acceso directo a la ficha de cada vehículo.</p>
+  </div>
+  <div class="filters" id="categoryFilters"><button class="chip active" data-category="">Todos</button><button class="chip" data-category="SUV">SUV</button><button class="chip" data-category="Sedán">Sedanes</button><button class="chip" data-category="Hatchback">Hatchbacks</button><button class="chip" data-category="Pickup">Pick-ups</button></div>
+  <div class="stock-toolbar"><div class="stock-count"><strong id="resultCount">6 vehículos</strong> <span>· inventario y fotografías ilustrativos</span></div><div class="toolbar-right"><label for="sortSelect" class="stock-count">Ordenar por</label><select id="sortSelect"><option value="featured">Destacados</option><option value="year-desc">Año: más reciente</option><option value="km-asc">Menor kilometraje</option><option value="name-asc">Marca A-Z</option></select></div></div>
+  <div class="compare-panel" id="comparePanel" hidden aria-live="polite">
+   <div class="compare-head"><div><b>Compará tus opciones</b><span id="compareCount">Elegí hasta 3 vehículos</span></div><button class="compare-clear" id="clearCompare" type="button">Vaciar comparación</button></div>
+   <div class="compare-table-wrap" id="compareTable"></div>
+  </div>
+  <div class="car-grid" id="carGrid" aria-live="polite"></div>
+ </div>
+</section>
+<section class="benefits">
+ <div class="wrap">
+  <div class="section-kicker" style="color:var(--accent)">Una compra más clara</div><h2 style="font-size:clamp(30px,4vw,44px);letter-spacing:-.05em;max-width:590px;margin:0">La información que necesitás, sin vueltas.</h2>
+  <div class="benefit-grid">
+   <div class="benefit"><div class="benefit-icon">⌕</div><h3>Buscá mejor</h3><p>Filtrá por marca, año y tipo de vehículo para encontrar opciones relevantes.</p></div>
+   <div class="benefit"><div class="benefit-icon">▧</div><h3>Conocé cada unidad</h3><p>Consultá los datos principales y revisá la galería antes de avanzar.</p></div>
+   <div class="benefit"><div class="benefit-icon">↗</div><h3>Consultá con contexto</h3><p>Cada consulta identifica el vehículo que te interesa para agilizar la conversación.</p></div>
+   <div class="benefit"><div class="benefit-icon">⇄</div><h3>Evaluá tu usado</h3><p>Compartí los datos de tu vehículo para iniciar una solicitud de tasación.</p></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="usado">
+ <div class="wrap trade-section">
+  <div class="trade-visual"><div class="trade-stamp">Tu próximo auto puede empezar con el que ya tenés.</div></div>
+  <div class="trade-copy"><div class="section-kicker">Tomamos tu usado</div><h2>¿Pensás cambiar el auto?</h2><p>Contanos qué vehículo tenés. Podés iniciar una solicitud de tasación y conversar sobre una posible operación de parte de pago.</p>
+   <div class="trade-steps"><div class="trade-step"><span class="step-num">01</span> Completá los datos de tu vehículo.</div><div class="trade-step"><span class="step-num">02</span> Adjuntá fotos y detalles relevantes.</div><div class="trade-step"><span class="step-num">03</span> Un asesor revisa la solicitud y te contacta.</div></div>
+   <button class="btn dark-btn" id="tradeButton">Iniciar tasación de muestra ↗</button>
+  </div>
+ </div>
+</section>
+<section class="section finance-section" id="financiacion">
+ <div class="wrap finance-wrap">
+  <div class="finance-copy"><div class="section-kicker">Simulador orientativo</div><h2>Entendé tus números antes de avanzar.</h2><p>Probá distintos anticipos, plazos y tasas para estimar una cuota. El cálculo es ilustrativo: no representa una oferta crediticia ni garantiza aprobación.</p></div>
+  <div class="finance-card"><h3>Calculá una cuota estimada</h3><p>Ingresá valores de ejemplo para explorar escenarios.</p>
+   <div class="finance-inputs">
+    <div><label for="vehiclePrice">Valor del vehículo ($)</label><input id="vehiclePrice" type="number" min="1" value="25000000"></div>
+    <div><label for="downPayment">Anticipo ($)</label><input id="downPayment" type="number" min="0" value="10000000"></div>
+    <div><label for="annualRate">Tasa nominal anual (%)</label><input id="annualRate" type="number" min="0" max="300" step=".1" value="60"></div>
+    <div><label for="term">Plazo</label><select id="term"><option value="12">12 cuotas</option><option value="24" selected>24 cuotas</option><option value="36">36 cuotas</option><option value="48">48 cuotas</option></select></div>
+   </div>
+   <div class="finance-result"><small>Cuota mensual estimada · sistema francés</small><strong id="monthlyPayment">$ —</strong><em id="financeNote">Cálculo ilustrativo sin gastos, seguros, impuestos ni cargos adicionales.</em></div>
+  </div>
+ </div>
+</section>
+<section class="section trust-section" id="nosotros">
+ <div class="wrap trust-grid">
+  <div class="trust-panel"><div class="section-kicker" style="color:var(--accent)">Transparencia primero</div><h3>Una decisión importante merece información clara.</h3>
+   <div class="trust-list"><div class="trust-item"><span class="check">✓</span><span>Datos del vehículo presentados de forma ordenada.</span></div><div class="trust-item"><span class="check">✓</span><span>Condiciones comerciales explicadas antes de avanzar.</span></div><div class="trust-item"><span class="check">✓</span><span>Disponibilidad y precio sujetos a confirmación.</span></div><div class="trust-item"><span class="check">✓</span><span>Contacto directo para resolver dudas sobre cada unidad.</span></div></div>
+  </div>
+  <div class="trust-copy"><div class="section-kicker">La experiencia Vértice</div><h2>Comprar un auto no debería ser complicado.</h2><p>Esta muestra propone una experiencia donde el catálogo, las fichas y las herramientas comerciales trabajan juntos. En una implementación real, esta sección se completa con la historia, el equipo, las instalaciones y las políticas verificables de la concesionaria.</p><p class="trust-note">No se publican testimonios, certificaciones ni cifras comerciales ficticias.</p></div>
+ </div>
+</section>
+<section class="contact-section">
+ <div class="wrap contact-wrap"><div><div class="eyebrow">Hablemos de tu próximo vehículo</div><h2>¿Encontraste una opción?</h2><p>Consultá por una unidad o acercanos tu búsqueda.</p></div><div class="contact-actions"><button class="btn btn-primary" id="contactButton">Consultar por WhatsApp ↗</button><a class="btn btn-outline" href="#stock">Volver al inventario</a></div></div>
+</section>
+</main>
+<section class="faq-section" id="preguntas">
+ <div class="wrap faq-grid">
+  <div><div class="section-kicker">Antes de avanzar</div><h2 style="font:800 clamp(30px,4vw,43px)/1.08 Manrope,sans-serif;letter-spacing:-.05em;margin:0">Preguntas frecuentes</h2><p style="color:#6e7672;font-size:13px;line-height:1.7;margin-top:15px">Información clara para que puedas evaluar tu próxima compra. Los datos comerciales definitivos deben ser confirmados por la concesionaria.</p></div>
+  <div class="faq-list">
+   <details><summary>¿Puedo coordinar una visita para ver el vehículo?</summary><p>Sí. Usá la opción de solicitar visita en la ficha del vehículo. La concesionaria deberá confirmar disponibilidad, día y horario.</p></details>
+   <details><summary>¿Puedo entregar mi vehículo usado?</summary><p>Podés enviar una consulta de tasación con los datos de tu vehículo. La valuación final requiere revisar la unidad y su documentación.</p></details>
+   <details><summary>¿La cuota del simulador es una oferta de financiación?</summary><p>No. Es un cálculo matemático orientativo. Las tasas, requisitos, gastos y condiciones reales deben ser informados y aprobados por la entidad o concesionaria correspondiente.</p></details>
+   <details><summary>¿El vehículo que aparece publicado está disponible?</summary><p>La disponibilidad debe confirmarse con el vendedor antes de viajar o realizar una reserva.</p></details>
+   <details><summary>¿Puedo reservar una unidad desde esta página?</summary><p>Podés iniciar una consulta de reserva. La reserva solo queda confirmada cuando la concesionaria informa y acepta expresamente sus condiciones.</p></details>
+  </div>
+ </div>
+</section>
+<footer class="footer"><div class="wrap footer-row"><div class="brand"><span class="brand-mark">V</span> VÉRTICE <span style="color:var(--accent)">MOTOR</span></div><div class="footer-note">Sitio conceptual de demostración. Marca, inventario, fotografías, características y datos del simulador son ilustrativos. Las imágenes se cargan desde Unsplash y deben reemplazarse por fotos reales y autorizadas de cada unidad antes de publicar.</div></div></footer>
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription" tabindex="-1"><button class="modal-close" id="modalClose" aria-label="Cerrar">×</button><div class="modal-content" id="modalContent"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+/* DEMO: completar whatsapp con el número comercial real (formato 54911XXXXXXXX). */
+const CONFIG={whatsapp:""};
+const cars=[
+{id:1,brand:"Toyota",model:"Corolla XEI",year:2022,km:42000,gear:"Automática",fuel:"Nafta",type:"Sedán",badge:"Selección",image:"https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1100&q=85",desc:"Sedán mediano de referencia, con una propuesta equilibrada para uso urbano y ruta.",features:["Motor 2.0","Caja CVT","Cámara de retroceso","Control de estabilidad"]},
+{id:2,brand:"Volkswagen",model:"Taos Comfortline",year:2023,km:31000,gear:"Automática",fuel:"Nafta",type:"SUV",badge:"Destacado",image:"https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1100&q=85",desc:"SUV de formato familiar, con posición de manejo elevada y espacio para viajar.",features:["Motor turbo","Caja automática","Sensores de estacionamiento","Control crucero"]},
+{id:3,brand:"Ford",model:"Ranger XLT",year:2021,km:67000,gear:"Manual",fuel:"Diésel",type:"Pickup",badge:"Pickup",image:"https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=1100&q=85",desc:"Pick-up mediana pensada para combinar trabajo, carga y uso cotidiano.",features:["Motor diésel","Doble cabina","Tracción 4x2","Control de estabilidad"]},
+{id:4,brand:"Peugeot",model:"208 Allure",year:2022,km:38000,gear:"Manual",fuel:"Nafta",type:"Hatchback",badge:"Urbano",image:"https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1100&q=85",desc:"Hatchback compacto para movilidad urbana, con dimensiones prácticas y diseño actual.",features:["Motor nafta","Caja manual","Pantalla multimedia","Sensores traseros"]},
+{id:5,brand:"Jeep",model:"Compass Longitude",year:2020,km:59000,gear:"Automática",fuel:"Nafta",type:"SUV",badge:"SUV",image:"https://images.unsplash.com/photo-1519245659620-e859806a8d3b?auto=format&fit=crop&w=1100&q=85",desc:"SUV con habitáculo amplio y una posición de manejo elevada.",features:["Motor nafta","Caja automática","Control de tracción","Cámara trasera"]},
+{id:6,brand:"Honda",model:"Civic EXL",year:2019,km:72000,gear:"Automática",fuel:"Nafta",type:"Sedán",badge:"Sedán",image:"https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=1100&q=85",desc:"Sedán de diseño deportivo, orientado a quienes priorizan confort y manejo.",features:["Motor nafta","Caja CVT","Control crucero","Climatizador"]}
+];
+let category="",query="",brand="",year="",type="",minKm="",maxKm="",fuel="",gear="";
+const grid=document.getElementById("carGrid"),count=document.getElementById("resultCount");
+const fmt=n=>new Intl.NumberFormat("es-AR",{maximumFractionDigits:0}).format(n);
+const storageKey="verticeMotorFavorites";
+function readFavorites(){try{return new Set(JSON.parse(localStorage.getItem(storageKey)||"[]").map(Number));}catch(_){return new Set();}}
+let favorites=readFavorites(),compareIds=[];
+function saveFavorites(){try{localStorage.setItem(storageKey,JSON.stringify([...favorites]));}catch(_){showToast("El navegador no permitió guardar favoritos.");}}
+function filteredCars(){
+ let list=cars.filter(c=>(!category||c.type===category)&&(!brand||c.brand===brand)&&(!year||c.year>=Number(year))&&(!type||c.type===type)&&(!query||(c.brand+" "+c.model).toLowerCase().includes(query))&&(!minKm||c.km>=Number(minKm))&&(!maxKm||c.km<=Number(maxKm))&&(!fuel||c.fuel===fuel)&&(!gear||c.gear===gear));
+ const sort=document.getElementById("sortSelect").value;
+ if(sort==="year-desc")list.sort((a,b)=>b.year-a.year);
+ if(sort==="km-asc")list.sort((a,b)=>a.km-b.km);
+ if(sort==="name-asc")list.sort((a,b)=>(a.brand+a.model).localeCompare(b.brand+b.model));
+ return list;
+}
+function render(){
+ const list=filteredCars();
+ count.textContent=list.length+" "+(list.length===1?"vehículo":"vehículos");
+ grid.innerHTML=list.length?list.map(c=>`<article class="car-card">
+  <div class="car-image"><img src="${c.image}" alt="Fotografía ilustrativa; no confirma que sea la unidad publicada." loading="lazy" decoding="async"><span class="car-tag">${c.badge}</span>
+  <button class="heart ${favorites.has(c.id)?"saved":""}" type="button" aria-label="${favorites.has(c.id)?"Quitar de":"Agregar a"} favoritos: ${c.brand} ${c.model}" aria-pressed="${favorites.has(c.id)}" data-heart="${c.id}">${favorites.has(c.id)?"♥":"♡"}</button></div>
+  <div class="car-info"><div class="car-brand">${c.brand}</div><h3 class="car-title">${c.model}</h3>
+  <div class="car-specs"><span class="spec">${c.year}</span><span class="spec">${fmt(c.km)} km</span><span class="spec">${c.gear}</span></div>
+  <div class="car-bottom"><div><div class="price-label">Precio</div><div class="price">Consultar</div></div><button class="card-cta" type="button" aria-label="Ver ficha de ${c.brand} ${c.model}" data-detail="${c.id}">↗</button></div>
+  <label class="compare-check"><input type="checkbox" data-compare="${c.id}" ${compareIds.includes(c.id)?"checked":""}> Comparar vehículo</label></div></article>`).join(""):`<div class="empty-state">No encontramos vehículos con esos filtros.<br><button class="btn dark-btn" style="margin-top:15px" type="button" onclick="resetFilters()">Limpiar búsqueda</button></div>`;
+ renderCompare();
+}
+function renderCompare(){
+ const panel=document.getElementById("comparePanel"),table=document.getElementById("compareTable"),selected=cars.filter(c=>compareIds.includes(c.id));
+ panel.hidden=!selected.length;
+ document.getElementById("compareCount").textContent=selected.length+" de 3 vehículos seleccionados";
+ if(!selected.length){table.innerHTML="";return;}
+ const rows=[["Vehículo",c=>c.brand+" "+c.model],["Año",c=>c.year],["Kilometraje",c=>fmt(c.km)+" km"],["Tipo",c=>c.type],["Combustible",c=>c.fuel],["Transmisión",c=>c.gear],["Precio","Consultar con la concesionaria"]];
+ table.innerHTML=`<table class="compare-table"><thead><tr><th>Característica</th>${selected.map(c=>`<th>${c.brand} ${c.model}</th>`).join("")}</tr></thead><tbody>${rows.map(([label,get])=>`<tr><td>${label}</td>${selected.map(c=>`<td>${typeof get==="function"?get(c):get}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+document.getElementById("clearCompare").addEventListener("click",()=>{compareIds=[];render();});
+function resetFilters(){
+ category="";query="";brand="";year="";type="";minKm="";maxKm="";fuel="";gear="";
+ ["q","brandFilter","yearFilter","typeFilter","minKm","maxKm","fuelFilter","gearFilter"].forEach(id=>document.getElementById(id).value="");
+ document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",!x.dataset.category));render();
+}
+document.getElementById("searchForm").addEventListener("submit",e=>{
+ e.preventDefault();query=document.getElementById("q").value.trim().toLowerCase();brand=document.getElementById("brandFilter").value;
+ year=document.getElementById("yearFilter").value;type=document.getElementById("typeFilter").value;minKm=document.getElementById("minKm").value;maxKm=document.getElementById("maxKm").value;
+ fuel=document.getElementById("fuelFilter").value;gear=document.getElementById("gearFilter").value;
+ if(minKm&&maxKm&&Number(minKm)>Number(maxKm)){showToast("El kilometraje mínimo no puede superar al máximo.");return;}
+ category="";document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",!x.dataset.category));render();document.getElementById("stock").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("categoryFilters").addEventListener("click",e=>{
+ const b=e.target.closest("button[data-category]");if(!b)return;category=b.dataset.category;type="";document.getElementById("typeFilter").value="";
+ document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render();
+});
+document.getElementById("sortSelect").addEventListener("change",render);
+grid.addEventListener("click",e=>{
+ const heart=e.target.closest("[data-heart]");if(heart){const id=Number(heart.dataset.heart);favorites.has(id)?favorites.delete(id):favorites.add(id);saveFavorites();render();return;}
+ const detail=e.target.closest("[data-detail]");if(detail)openCar(Number(detail.dataset.detail));
+});
+grid.addEventListener("change",e=>{
+ const input=e.target.closest("[data-compare]");if(!input)return;const id=Number(input.dataset.compare);
+ if(input.checked){if(compareIds.length>=3){input.checked=false;showToast("Podés comparar hasta 3 vehículos a la vez.");return;}compareIds.push(id);}
+ else compareIds=compareIds.filter(x=>x!==id);
+ renderCompare();
+});
+const backdrop=document.getElementById("modalBackdrop"),modal=backdrop.querySelector(".modal"),modalContent=document.getElementById("modalContent");
+let lastFocus=null;
+function openModal(){lastFocus=document.activeElement;backdrop.classList.add("open");backdrop.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";document.getElementById("modalClose").focus();}
+function closeModal(){if(!backdrop.classList.contains("open"))return;backdrop.classList.remove("open");backdrop.setAttribute("aria-hidden","true");document.body.style.overflow="";if(lastFocus&&typeof lastFocus.focus==="function")lastFocus.focus();}
+function openCar(id){
+ const c=cars.find(x=>x.id===id);if(!c)return;
+ modalContent.innerHTML=`<div class="modal-image"><img src="${c.image}" alt="Imagen ilustrativa; verificar fotografías reales de la unidad antes de publicar." loading="lazy"></div>
+ <div class="modal-details"><div class="section-kicker">Ficha de demostración · ${c.type}</div><h2 id="modalTitle">${c.brand} ${c.model}</h2><p id="modalDescription">${c.desc}</p>
+ <div class="modal-specs"><div class="modal-spec"><small>Año</small><b>${c.year}</b></div><div class="modal-spec"><small>Kilometraje</small><b>${fmt(c.km)} km</b></div><div class="modal-spec"><small>Transmisión</small><b>${c.gear}</b></div><div class="modal-spec"><small>Combustible</small><b>${c.fuel}</b></div></div>
+ <b style="font-size:12px">Equipamiento de ejemplo</b><ul class="features-list">${c.features.map(f=>`<li>${f}</li>`).join("")}</ul>
+ <p class="notice">Unidad, fotografía, equipamiento y kilometraje ilustrativos. No confirman una publicación real, estado ni disponibilidad. Antes de publicar deben reemplazarse por información y fotografías verificadas.</p>
+ <div class="action-grid"><button class="btn btn-primary" type="button" data-intent="consulta">Consultar unidad ↗</button><button class="btn dark-btn" type="button" data-intent="visita">Solicitar visita</button><button class="btn dark-btn" type="button" data-intent="prueba">Coordinar prueba de manejo</button><button class="btn dark-btn" type="button" data-intent="reserva">Consultar reserva</button><button class="btn btn-outline" style="background:#202426;color:#fff" type="button" id="closeDetails">Cerrar ficha</button></div>
+ <p class="contact-explain">Las solicitudes se envían al WhatsApp comercial cuando se configura el número. Una reserva no queda confirmada hasta que la concesionaria acepte sus condiciones.</p></div>`;
+ openModal();
+ modalContent.querySelectorAll("[data-intent]").forEach(b=>b.addEventListener("click",()=>{
+  const labels={consulta:"Quisiera consultar por",visita:"Quisiera coordinar una visita para ver",prueba:"Quisiera coordinar una prueba de manejo de",reserva:"Quisiera consultar las condiciones para reservar"};
+  contactWhatsApp(`${labels[b.dataset.intent]} ${c.brand} ${c.model} ${c.year}. ¿Podrían brindarme información sobre disponibilidad y condiciones?`);
+ }));
+ document.getElementById("closeDetails").addEventListener("click",closeModal);
+}
+document.getElementById("modalClose").addEventListener("click",closeModal);
+backdrop.addEventListener("click",e=>{if(e.target===backdrop)closeModal();});
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape")closeModal();
+ if(e.key==="Tab"&&backdrop.classList.contains("open")){
+  const f=[...modal.querySelectorAll('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])')];
+  if(!f.length)return;const first=f[0],last=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+ }
+});
+let toastTimer;function showToast(t){const el=document.getElementById("toast");el.textContent=t;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),3300);}
+function contactWhatsApp(message){
+ const number=(CONFIG.whatsapp||"").replace(/\D/g,"");
+ if(!number){showToast("Demo: falta configurar el número real de WhatsApp de la concesionaria.");return;}
+ window.open("https://wa.me/"+number+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
+}
+document.getElementById("tradeButton").addEventListener("click",()=>{
+ modalContent.innerHTML=`<div class="modal-details" style="grid-column:1/-1"><div class="section-kicker">Solicitud de tasación</div><h2 id="modalTitle">Contanos sobre tu usado</h2><p id="modalDescription">Completá los datos para iniciar una consulta. La valuación final requiere revisar el vehículo y su documentación.</p>
+ <form id="tradeForm" class="finance-inputs">
+ <div><label for="tradeBrand">Marca</label><input id="tradeBrand" name="marca" required maxlength="40" placeholder="Ej. Toyota"></div>
+ <div><label for="tradeModel">Modelo</label><input id="tradeModel" name="modelo" required maxlength="50" placeholder="Ej. Corolla"></div>
+ <div><label for="tradeYear">Año</label><input id="tradeYear" name="año" required type="number" min="1950" max="2035" placeholder="2020"></div>
+ <div><label for="tradeKm">Kilometraje</label><input id="tradeKm" name="kilometraje" required type="number" min="0" max="2000000" placeholder="65000"></div>
+ <div style="grid-column:1/-1"><label for="tradeName">Tu nombre</label><input id="tradeName" name="nombre" required maxlength="70" autocomplete="name" placeholder="Nombre y apellido"></div>
+ <div style="grid-column:1/-1"><label for="tradePhone">Tu teléfono</label><input id="tradePhone" name="teléfono" required type="tel" maxlength="30" autocomplete="tel" placeholder="Código de área y número"></div>
+ <div style="grid-column:1/-1"><p class="contact-explain">Para completar la evaluación, el vendedor podrá pedirte fotografías del exterior, interior y documentación por el canal de contacto.</p><button class="btn btn-primary" type="submit">Enviar consulta por WhatsApp ↗</button></div></form></div>`;
+ openModal();
+ document.getElementById("tradeForm").addEventListener("submit",e=>{
+  e.preventDefault();const d=new FormData(e.currentTarget);
+  const msg=`Hola, quiero consultar por la tasación de mi usado.\nMarca: ${d.get("marca")}\nModelo: ${d.get("modelo")}\nAño: ${d.get("año")}\nKilometraje: ${d.get("kilometraje")} km\nNombre: ${d.get("nombre")}\nTeléfono: ${d.get("teléfono")}`;
+  if(!(CONFIG.whatsapp||"").replace(/\D/g,"")){showToast("Formulario validado. Falta configurar WhatsApp para enviar la consulta.");return;}
+  contactWhatsApp(msg);closeModal();
+ });
+});
+document.getElementById("contactButton").addEventListener("click",()=>contactWhatsApp("Hola, quisiera recibir información sobre los vehículos disponibles."));
+document.getElementById("menuToggle").addEventListener("click",()=>{const links=document.getElementById("navlinks"),opened=links.classList.toggle("open");document.getElementById("menuToggle").setAttribute("aria-expanded",String(opened));});
+document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",()=>{document.getElementById("navlinks").classList.remove("open");document.getElementById("menuToggle").setAttribute("aria-expanded","false");}));
+function calc(){
+ const price=Number(document.getElementById("vehiclePrice").value),down=Number(document.getElementById("downPayment").value),annual=Number(document.getElementById("annualRate").value),n=Number(document.getElementById("term").value),principal=price-down,out=document.getElementById("monthlyPayment");
+ if(!Number.isFinite(price)||!Number.isFinite(down)||!Number.isFinite(annual)||!Number.isFinite(n)||price<=0||down<0||down>=price||annual<0||n<=0){out.textContent="Revisá los valores";document.getElementById("financeNote").textContent="El anticipo debe ser menor al valor del vehículo y la tasa no puede ser negativa.";return;}
+ const r=annual/100/12,pmt=r===0?principal/n:principal*r/(1-Math.pow(1+r,-n));
+ if(!Number.isFinite(pmt)){out.textContent="No disponible";return;}
+ out.textContent="$ "+fmt(Math.round(pmt));document.getElementById("financeNote").textContent="Capital financiado: $ "+fmt(principal)+". Estimación matemática por sistema francés; no incluye gastos, seguros, impuestos ni cargos. No es una oferta de crédito.";
+}
+["vehiclePrice","downPayment","annualRate","term"].forEach(id=>document.getElementById(id).addEventListener("input",calc));
+calc();render();
+</script>
+
+<script src="codec.js?v=20261210a"></script>
+<script src="concesionaria.js?v=20261210a"></script>
+</body>
+</html>
