@@ -1,6 +1,28 @@
 {
   "searches": [
     {
+      "id": "20261212-235339_concesionario-de-autos-9-barrios-caba",
+      "query": "Concesionario de autos · 9 barrios CABA",
+      "date": "20261212-235339",
+      "date_label": "2026-12-12 23:53 (America/Buenos_Aires)",
+      "n_raw": 237,
+      "n_limpio": 35,
+      "rubro": "Concesionario de autos",
+      "barrios": [
+        "Boedo",
+        "Parque Patricios",
+        "Barracas",
+        "La Boca",
+        "Nueva Pompeya",
+        "Parque Chacabuco",
+        "Villa Soldati",
+        "Villa Lugano",
+        "Villa Riachuelo"
+      ],
+      "lugares": [],
+      "file": "20261212-235339_concesionario-de-autos-9-barrios-caba.json"
+    },
+    {
       "id": "20261212-212743_concesionaria-de-autos-20-barrios-caba",
       "query": "Concesionaria de autos · 20 barrios CABA",
       "date": "20261212-212743",

@@ -1,0 +1,1144 @@
+{
+  "id": "20261212-235339_concesionario-de-autos-9-barrios-caba",
+  "query": "Concesionario de autos · 9 barrios CABA",
+  "date": "20261212-235339",
+  "date_label": "2026-12-12 23:53 (America/Buenos_Aires)",
+  "n_raw": 237,
+  "n_limpio": 35,
+  "rubro": "Concesionario de autos",
+  "barrios": [
+    "Boedo",
+    "Parque Patricios",
+    "Barracas",
+    "La Boca",
+    "Nueva Pompeya",
+    "Parque Chacabuco",
+    "Villa Soldati",
+    "Villa Lugano",
+    "Villa Riachuelo"
+  ],
+  "lugares": [],
+  "prospects": [
+    {
+      "nombre": "TOYOTA VIOLA Posventa",
+      "reseñas": "855",
+      "rating": "4.6",
+      "telefono": "1149413635",
+      "whatsapp": "https://wa.me/5491149413635",
+      "link_maps": "https://www.google.com/maps/place/TOYOTA+VIOLA+Posventa/data=!4m7!3m6!1s0x95bccb18c2be6cdb:0xa25d0b26a1971144!8m2!3d-34.6278223!4d-58.396314!16s%2Fg%2F11b6yj8pwr!19sChIJ22y-whjLvJURRBGXoSYLXaI?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Ciudad Autonoma de BuenosAires Ciudad Autónoma de Buenos Aires, Av. Juan de Garay 2269, C1256 AAE, Argentina",
+      "categoria": "Concesionario Toyota",
+      "horarios": "lun a vie 8 a.m.–1 p.m., 2–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Omar Testa",
+          "texto": "No estaba muy conforme con Viola Consecionaria!!! Pero el pos venta la verdad me sorprendió!! Una atención personalizada, todo muy ágil, el jefe de taller se…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juan Facundo Fariña Videla",
+          "texto": "El servicio es rápido y bien organizado. Ahora es cuestión de ver, tras los kilómetros, que tan efectivo sea. El precio es tan alto como en otros service de…",
+          "estrellas": 4
+        },
+        {
+          "nombre": "Fabian Maresca",
+          "texto": "Muy buena atención, un amigo me lo recomendó y ya hace unos años que cada 10.000 kms paso, lo recomiendo!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Marcelo Said",
+          "texto": "Impecable trato y atencion",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Bustelo Automotores",
+      "reseñas": "246",
+      "rating": "4.9",
+      "telefono": "5455125391",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Bustelo+Automotores/data=!4m7!3m6!1s0x95bccbd5d44945f7:0x57b21f98e3948011!8m2!3d-34.6449089!4d-58.4604192!16s%2Fg%2F11c2pmzx30!19sChIJ90VJ1NXLvJUREYCU45gfslc?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Lafuente 1233, C1406 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 10 a.m.–7 p.m. · sáb 10 a.m.–4 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Maria Maiorano",
+          "texto": "La combinación perfecta para con el cliente: profesionalismo y amabilidad . Atención personalizada y resolución de todo el proceso de compra. Una experiencia…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ivana Frias",
+          "texto": "La recomiendo por el trato personalizado y por el cumplimiento en el plazo de entrega. Me trataron muy amablemente, y me ayudaron con todos los trámites. Dario…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Erika Orellano",
+          "texto": "\"Excelente atención y un trato humano sumamente empático y cordial desde el primer momento. Destaco el alto nivel de profesionalismo y conocimiento de Darío y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Daiana Sánchez",
+          "texto": "Quiero destacar la atención del dueño y empleados, siempre predispuestos a resolver cualquier inquietud, todo fue más rápido de lo pactado, super recomiendo…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Taxis los Hermanos L.C",
+      "reseñas": "229",
+      "rating": "4.9",
+      "telefono": "1128799385",
+      "whatsapp": "https://wa.me/5491128799385",
+      "link_maps": "https://www.google.com/maps/place/Taxis+los+Hermanos+L.C/data=!4m7!3m6!1s0x95bccba8c3d810ff:0xcbd465642e764de7!8m2!3d-34.6363446!4d-58.4249377!16s%2Fg%2F11gwfkcp_r!19sChIJ_xDYw6jLvJUR5012LmRl1Ms?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Parque Chacabuco, Av. La Plata 1859, C1424 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Consecionaria de vehículos de powersports",
+      "horarios": "lun a vie 10 a.m.–6 p.m. · sáb 9:30 a.m.–4 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "marcos salomon",
+          "texto": "Muy linda experiencia con poco anticipo y en una semana ellos hicieron lo posible para poder retirar el vehículo.lo recomiendo. Excelente atención",
+          "estrellas": 5
+        },
+        {
+          "nombre": "guillermo di iorio",
+          "texto": "Fui averiguar varias veces por un auto y me dí cuenta que eran muy responsables y honesto, está vez fui a concretar una compra y fui atendido por Alvano , me…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Valentin Mendoza",
+          "texto": "Excelente experiencia con Taxi Los Hermanos. Hice el cambio de unidad y pude pasar a un taxi modelo 2019. Quiero destacar la muy buena atención de Lucas y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Crysthy Pineda",
+          "texto": "Luciano desde un inicio siempre me dio seguridad. Y después tuve todo el acompañamiento por parte de Lucas ,recibí la mejor experiencia . Puedo dar fe que las…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Concesionario Madero",
+      "reseñas": "223",
+      "rating": "4.9",
+      "telefono": "1126473044",
+      "whatsapp": "https://wa.me/5491126473044",
+      "link_maps": "https://www.google.com/maps/place/Concesionario+Madero/data=!4m7!3m6!1s0x95bcc9eabad51017:0x72b53c030baa67ad!8m2!3d-34.6647151!4d-58.5050191!16s%2Fg%2F11stj08df2!19sChIJFxDVuurJvJURrWeqCwM8tXI?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Carhué 2528, C1440 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 10 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Roman Vietto",
+          "texto": "100% recomendable, seriedad , honestidad y sobre todo muy buenas unidades. Cumplieron todo en tiempo y forma en la entrega del auto como se prometio. Muchas…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ezequiel Romero",
+          "texto": "Buenas noche!!! Hoy me entregaron el hondita fit para mis hijos!!! Muy buena experiencia yo solo me ocupe de pagarlo y ellos de transferencia y colocarle los…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Beto Villalba",
+          "texto": "Excelente atención y muy buen vehículo me vendieron La rapidez de la entrega y el orden de toda la documentación Para recomendar gracias por la sorpresa en la…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "María Insaurralde",
+          "texto": "⭐⭐⭐⭐⭐ ¡Excelente experiencia de principio a fin! Desde el primer contacto hasta el momento de retirar el auto, todo fue súper claro, transparente y organizado…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Garo",
+      "reseñas": "129",
+      "rating": "4.9",
+      "telefono": "1162626250",
+      "whatsapp": "https://wa.me/5491162626250",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Garo/data=!4m7!3m6!1s0x95bcc913609108b9:0xa7eb2f6c97ffdb0b!8m2!3d-34.6624008!4d-58.4864943!16s%2Fg%2F11j130k_9p!19sChIJuQiRYBPJvJURC9v_l2wv66c?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Eva Perón 5719, C1440 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 10:30 a.m.–7 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "bea acosta",
+          "texto": "La verdad muy bueno todo. Del primer contacto con la empresa, hasta el último momento. Flavio es un genio total. Lo súper recomendamos, no lo duden. Yo estaba…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "ej lechero",
+          "texto": "La verdad muy buena la amarock v6 q les compre ni un problema gracias muchacho",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Lucho Gerolami",
+          "texto": "Excelente atención y muy buena experiencia. Desde el primer momento fueron muy amables, transparentes y profesionales. Cumplieron con todo lo acordado y me…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Jorge Guerra",
+          "texto": "Gracias Flavio por la atención y la predisposición de resolver todas nuestras dudas. Muy buena compra. Gracias nuevamente!",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Mautomotores",
+      "reseñas": "118",
+      "rating": "4.5",
+      "telefono": "1130375491",
+      "whatsapp": "https://wa.me/5491130375491",
+      "link_maps": "https://www.google.com/maps/place/Mautomotores/data=!4m7!3m6!1s0x95bcb7f2bb90f5b9:0xb4958eed3d1435c7!8m2!3d-34.6092971!4d-58.5246966!16s%2Fg%2F11p0cf0py9!19sChIJufWQu_K3vJURxzUUPe2OlbQ?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "C. Asunción 5073, C1419 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–3 p.m.",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "KE/AUTOS // Agencia de autos",
+      "reseñas": "108",
+      "rating": "5.0",
+      "telefono": "1122875204",
+      "whatsapp": "https://wa.me/5491122875204",
+      "link_maps": "https://www.google.com/maps/place/KE%2FAUTOS+%2F%2F+Agencia+de+autos/data=!4m7!3m6!1s0x95bcc90037705bb1:0x2b9661c4bbe238a7!8m2!3d-34.6487496!4d-58.4693562!16s%2Fg%2F11ygt6jgc9!19sChIJsVtwNwDJvJURpzjiu8Rhlis?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Eva Perón 3953, C1407 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 10:30 a.m.–6:30 p.m. · sáb 10:30 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Landy Silva",
+          "texto": "«Quiero agradecer por la excelente atención recibida al adquirir mi auto. Me dedicaron tiempo para resolver cada duda, me mostraron cada detalle del vehículo…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ernesto Jorge Aguinaco",
+          "texto": "Mi nombre es Ernesto Aguinaco y solo tengo palabras de SASTIFACION . Primero x LA ATENCIÓN RECIBIDA. SEGUNDO POR LA SERIEDAD DE LOS RESPONSABLES Y TERCERO POR…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Emily",
+          "texto": "⭐⭐⭐⭐⭐ Muy conforme con la compra de mi primer auto. Desde el primer momento recibí una excelente atención, con mucha paciencia y asesoramiento. Son gente muy…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Andru porcelana fria",
+          "texto": "La mejor puntuación para todo el equipo de Ke/autos. Retire mi Clio hace unos días, mi primer auto!!! ☺️ Muy contenta por lo claro, rápido y fácil que fue todo…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "CIMARAUTOMOTORES 🚙",
+      "reseñas": "95",
+      "rating": "4.4",
+      "telefono": "1152482875",
+      "whatsapp": "https://wa.me/5491152482875",
+      "link_maps": "https://www.google.com/maps/place/CIMARAUTOMOTORES+%F0%9F%9A%99/data=!4m7!3m6!1s0x95bccedd1772eaf5:0xaef24b4aef639067!8m2!3d-34.7088991!4d-58.4987598!16s%2Fg%2F11c1wwzqb3!19sChIJ9epyF93OvJURZ5Bj70pL8q4?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. de Circunvalación 2005, B1771 Tapiales, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 9 a.m.–5:30 p.m. · sáb 9 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Hernan Blas",
+          "texto": "Excelente atención hace 20 años que cambió mis autos en cimar automotores super recomendable",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Stephanie Costa",
+          "texto": "Excelente atención! Muy buen trato y cumplieron con todo lo pactado, híper rápido!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "May Digital",
+          "texto": "La atencion 100%, nos acompañaron en cada paso y nos sacaron todas las dudas!! Muy conformes, finacion super acesibles..Muchas gracias, feliz con nuestro nuevo…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Damian Cofre",
+          "texto": "Muy buena atención, son gente responsable q te brindan sorpresas me dijieron en 5 días tenes el auto al fin acabo me llamaron lo tuve a los dos días q entregué…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Million Cars",
+      "reseñas": "84",
+      "rating": "4.8",
+      "telefono": "1159465637",
+      "whatsapp": "https://wa.me/5491159465637",
+      "link_maps": "https://www.google.com/maps/place/Million+Cars/data=!4m7!3m6!1s0x95bccbde9c40651f:0x5a4fd19e3c78dd94!8m2!3d-34.6477723!4d-58.4628117!16s%2Fg%2F11x2gmscx3!19sChIJH2VAnN7LvJURlN14PJ7RT1o?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Pergamino 1590, C1406 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Consecionaria de vehículos de powersports",
+      "horarios": "lun a vie 9:30 a.m.–6 p.m. · sáb 11 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "alfredo gabriel Fernandez",
+          "texto": "Llegue de casualidad por mercado libre y me encontré lo que estaba buscando excelente servicio.. muy rápido y muy amable lo solucionaron todo sin ningún…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Laura Inés Rodriguez",
+          "texto": "Excelente atención. Gran calidad en el saber sobre autos. Entrega de calidad, con el auto lavado y en impecable estado. Seriedad en lo referente a papeles del…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Carlos Delgado",
+          "texto": "Buena atención, predisposición, accesoramiento y calidad del producto q adquirimos........... Muy recomendable .",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ludmila Nahir",
+          "texto": "Excelente atención no duden , meses buscando el vento de mis sueños y no encontraba hasta que conocí a million y obvio apenas lo vi lo compré superaron mis…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Kompressor",
+      "reseñas": "69",
+      "rating": "4.5",
+      "telefono": "1149215363",
+      "whatsapp": "https://wa.me/5491149215363",
+      "link_maps": "https://www.google.com/maps/place/Kompressor/data=!4m7!3m6!1s0x95bccbaedb440001:0x946fb3a0cce7fbe5!8m2!3d-34.6366435!4d-58.4242778!16s%2Fg%2F11c6pp3g35!19sChIJAQBE267LvJUR5fvnzKCzb5Q?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. La Plata 1846, C1250AAV Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 9:30 a.m.–7 p.m. · sáb 9:30 a.m.–5 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Gabriel Hernan Vila",
+          "texto": "En dos días compre el auto, todo muy claro y certero, impecable atención de Gustavo y siempre impecable la concesionaria de Marcos. Volvi después de 4 años y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ruben Santa",
+          "texto": "Buenas tardes. Quiero dejar mi experiencia con la compra de una hermosa van. Me contacto x marketplace con un vendedor Efra Fernández, respondió a mis…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Santiago Celentano",
+          "texto": "Excelente Atención, autos de primera y muy accesibles, ya voy por el 3 auto comprado con ellos y siempre sin problemas, Gustavo es un fenómeno y toda la gente…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Lig Javi",
+          "texto": "La verdad que entre tanta chantada, tanto ventajero, tanta especulación, falsas publicaciones, estafas, sobreprecios, etc. Encontrar esta concesionaia fue todo…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Villanueva Automóviles",
+      "reseñas": "68",
+      "rating": "4.4",
+      "telefono": "1123598954",
+      "whatsapp": "https://wa.me/5491123598954",
+      "link_maps": "https://www.google.com/maps/place/Villanueva+Autom%C3%B3viles/data=!4m7!3m6!1s0x95bcc9f2b8582df9:0xd9a73fdfe1028810!8m2!3d-34.622935!4d-58.473323!16s%2Fg%2F1txfqbkj!19sChIJ-S1YuPLJvJUREIgC4d8_p9k?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Nazca 818, C1406 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–1 p.m., 4–7 p.m. · sáb 9 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "D",
+          "texto": "Excelente empresa fliar, toda la flia súper honesta, te venden excelentes autos y a su vez te toman el tuyo para la venta y lo venden muy bien. Gente súper…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Francisco Mata",
+          "texto": "Excelente servicio, los chicos muy amables y colaborativos y profesionales. Te ayudan con la gestión y los trámites. Un lugar de familia. 100% recomendado.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "vanina roxana rojas",
+          "texto": "Excelente atención. Ernesto un genio y el hijo muy amables los dos. No tuvimos ningún problema y se cumplió con lo pautado. Honestidad.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Bernardino Avila",
+          "texto": "Tenía un auto publicado a $350.000 lo voy a ver, me gusta le digo que voy a volver con el mecánico para revisarlo, ponemos día y hora. Primero me lo aumenta a…",
+          "estrellas": 1
+        }
+      ]
+    },
+    {
+      "nombre": "Macias",
+      "reseñas": "63",
+      "rating": "4.0",
+      "telefono": "1149238684",
+      "whatsapp": "https://wa.me/5491149238684",
+      "link_maps": "https://www.google.com/maps/place/Macias/data=!4m7!3m6!1s0x95bcca4c6fa71a5b:0xa5a0e18d3ecab088!8m2!3d-34.6290441!4d-58.4334325!16s%2Fg%2F1td8_9hl!19sChIJWxqnb0zKvJURiLDKPo3hoKU?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. José María Moreno 886, C1424AAV Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a sáb 9 a.m.–7 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Bruno B",
+          "texto": "Consecionaria, sería. Quienes atienden mejor aún. Autos impecables",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Bruno Vazquez Puyo",
+          "texto": "La verdad un desastre, mil vueltas para todo, me dijeron que el auto estaba perfecto y tenía mil cosas eléctricas que empezaron a fallar a los días de que me…",
+          "estrellas": 1
+        },
+        {
+          "nombre": "EdgM Sosa",
+          "texto": "Desastre! Te hacen perder el tiempo, ir 2 veces, la 2da. con tu mecánico y al final te dicen 48 hs después que no van a hacer la operación. 🤦🤦🤦 Una…",
+          "estrellas": 1
+        },
+        {
+          "nombre": "Ignacio Godoy",
+          "texto": "Compré un vehículo. estado muy bueno. Pero estuve más de 1 mes para que me den los papeles. Tuve yo que ir en persona a buscarlos porque \"la gestoría\" estaba…",
+          "estrellas": 1
+        }
+      ]
+    },
+    {
+      "nombre": "Jorge Carbone S.A.",
+      "reseñas": "60",
+      "rating": "4.6",
+      "telefono": "1145674075",
+      "whatsapp": "https://wa.me/5491145674075",
+      "link_maps": "https://www.google.com/maps/place/Jorge+Carbone+S.A./data=!4m7!3m6!1s0x95bcb7d0f05f19e1:0xbb28c7c17f1947ad!8m2!3d-34.6095098!4d-58.5184629!16s%2Fg%2F1vcq8sjt!19sChIJ4Rlf8NC3vJURrUcZf8HHKLs?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Lastra 3521, C1419 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 10 a.m.–7 p.m. · sáb 10 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Marcelo Cantellanos",
+          "texto": "Muy buena atención al cliente, gente de muchos años en el barrio, Nico y Jorge dos personas de trabajo!!! RECOMENDABLE 100% !!!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Sergio Rodriguez",
+          "texto": "Jorge es una persona excelente como vendedor, además es dueño de la empresa y rápido para hacer amigos. Sus ventas son plenas de información al cliente, de…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Christina Winter",
+          "texto": "Jorge Carbone, Excelente persona y vendedor. Comprar en tu empresa un coche tan hermoso fue una experiencia muy satisfactoria para nosotros. Muchas gracias por…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Alfio Biondi",
+          "texto": "Si bien en anteriores oportunidades siempre me decidí por comprar a dueños directos y le hui a los concesionarios, esta vez me animé y no me decepcionaron para…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "ACM Motors",
+      "reseñas": "56",
+      "rating": "4.5",
+      "telefono": "1149228790",
+      "whatsapp": "https://wa.me/5491149228790",
+      "link_maps": "https://www.google.com/maps/place/ACM+Motors/data=!4m7!3m6!1s0x95bccba584e6ca01:0x2885c8d8e67c1dc9!8m2!3d-34.640382!4d-58.4254394!16s%2Fg%2F1tdr9crq!19sChIJAcrmhKXLvJURyR185tjIhSg?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Cobo 635, C1424 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 11 a.m.–6 p.m. · sáb 11 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Diego Marchesi",
+          "texto": "Muy conforme con la atención y la seriedad de esta concesionaria. Realicé una operación entregando un Peugeot 308 en parte de pago por un Peugeot 2008 y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gabriela Nora Perez",
+          "texto": "Muy buena atención. El auto un 10. Me dio tranquilidad que me lo recomendaran y que está hace mucho en la zona .",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juan Pablo Pacheco",
+          "texto": "Una gran atencion y transparencia de principio a fin de parte de Adrian y Karina que tambien me asesoraron con paciencia para realizar todos los tramites…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Iván José",
+          "texto": "Excelente atención! Excelente experiencia! Adrian y Karina te explican las condiciones sin letras chicas, te acompañan y asesoran en todo momento, desde el día…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Puerto Madero Automóviles",
+      "reseñas": "53",
+      "rating": "4.8",
+      "telefono": "1134572200",
+      "whatsapp": "https://wa.me/5491134572200",
+      "link_maps": "https://www.google.com/maps/place/Puerto+Madero+Autom%C3%B3viles/data=!4m7!3m6!1s0x95a335d9e0af607d:0xb43f0b80b7daccc0!8m2!3d-34.6165047!4d-58.3629917!16s%2Fg%2F11stk24369!19sChIJfWCv4Nk1o5URwMzat4ALP7Q?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Olga Cossettini 1631 Piso 1 departamento 103, C1107CEM Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 10 a.m.–6 p.m. · sáb 10 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Felix Templar",
+          "texto": "Mi nombre es Marcelo Guibert y mi Sra Margarita Silveira Peralta. Llegamos a PMA gracias a nuestra hija y yerno quienes quedaron encantados cuando compraron su…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "SANDRA NOGUEIRA",
+          "texto": "La mejor agencia que podes encontrar para comprar o vender tu auto ! Súper confiables! Excelentes autos ,y tremenda calidad humana! Es la segunda vez que los…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juan Manuel Favilla",
+          "texto": "Impecable todo. Super honestos te ahorran todo el trámite. Nunca compré un auto tan fácil. La atención Graciela muy buena está en todas. El próximo auto lo…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gaston Carranza",
+          "texto": "Tuve una experiencia excelente con la agencia. Me atendió Carla, quien fue súper profesional, atenta y muy clara en cada paso del proceso. Respondió todas mis…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores La Favorita S.A.",
+      "reseñas": "53",
+      "rating": "4.5",
+      "telefono": "5449128934",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Automotores+La+Favorita+S.A./data=!4m7!3m6!1s0x95bccb05dfa9b319:0xfe0848124ba95bb3!8m2!3d-34.6518607!4d-58.4135403!16s%2Fg%2F1tfcvdy3!19sChIJGbOp3wXLvJURs1upSxJICP4?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Traful 3774, C1437 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario Mercedes Benz",
+      "horarios": "lun a vie 8 a.m.–5 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Sebastian Pedrozo",
+          "texto": "Excelente lugar para solicitar repuestos originales de mercedes",
+          "estrellas": 4
+        },
+        {
+          "nombre": "Roberto R. Roberts",
+          "texto": "La atención es cordial y profesional, brindando asesoramiento claro y detallado durante todo el proceso de compra. Ofrecen facilidades de financiación y se…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "federico schwenke",
+          "texto": "Excelente atención. Nada que objetar!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "TODO PARTS JOSE LUIS",
+          "texto": "EN REPUESTOS , LA ATENCION ES MUY ESMERADA Y OPTIMA PARA SOLUCIONAR LAS NECESIDADES DE LOS CLIENTES .",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Patricios",
+      "reseñas": "38",
+      "rating": "4.3",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Patricios/data=!4m7!3m6!1s0x95bccb104ccca609:0xc5ffa289419585ba!8m2!3d-34.6363117!4d-58.404069!16s%2Fg%2F11c509js81!19sChIJCabMTBDLvJURuoWVQYmi_8U?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "C1244AAS, Deán Funes 2155, C1244AAS Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 10 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Alejandro Augusto",
+          "texto": "Excelente, hace muchos años que me manejan el tema de los autos. Les dejo el usado, me lo venden a un muy buen precio y me consiguen el Okm también a un muy…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Natalio Corona",
+          "texto": "Muy amable atencion,asesoramiento y autos en buen estado,muy recomendables.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "carlos rial",
+          "texto": "Les compré dos autos con muy buenos resultados. La atención es excelente y cumplen todo lo conversado. SuperRecomendables!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Marcelo F B",
+          "texto": "He comprado 3 vehiculos y seguro se vendrá un 4°. Muy buena atecion y recomendaciones de sus dueños, hay vehiculos de todos los tipos, solo hay que buscar y…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Via sur",
+      "reseñas": "37",
+      "rating": "4.0",
+      "telefono": "1149229222",
+      "whatsapp": "https://wa.me/5491149229222",
+      "link_maps": "https://www.google.com/maps/place/Via+sur/data=!4m7!3m6!1s0x95bccbaedd987001:0xb777b81b0074097f!8m2!3d-34.6366418!4d-58.4242782!16s%2Fg%2F1vzn6rrm!19sChIJAXCY3a7LvJURfwl0ABu4d7c?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. La Plata 1860, C1250AAV Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a sáb 9 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Facundo F. P.",
+          "texto": "Muy buena atención del Sr. Daniel G. y Matías, cumpliendo con lo pactado en tiempo y forma, dándonos toda la ayuda necesaria , y acompañamiento para poder…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Pau Iannetta",
+          "texto": "Tanto la atención como el auto fueron impecables. Un Gol hermoso en optimas condiciones. Muy bien predispuesto a responder todas nuestras consultas. Muchas…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Anibal Turconni",
+          "texto": "Compre un vehículo en VIA Sur Automóviles y quiero expresar que quedé muy conforme con la atención y el auto que me llevé, creo que es justo recomendarlo como…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Daniel Anibal CURVA",
+          "texto": "Muy buena atención, como si fuera de la familia. Quedamos en confirmar la compra, pero me parecieron honestos. Graciaa",
+          "estrellas": 4
+        }
+      ]
+    },
+    {
+      "nombre": "Tadeo Taddia e Hijo Automoviles desde 1953",
+      "reseñas": "32",
+      "rating": "4.2",
+      "telefono": "1149326153",
+      "whatsapp": "https://wa.me/5491149326153",
+      "link_maps": "https://www.google.com/maps/place/Tadeo+Taddia+e+Hijo+Automoviles+desde+1953/data=!4m7!3m6!1s0x95bccaf7e6dfa591:0x85a84d986567d3a4!8m2!3d-34.6163056!4d-58.4167809!16s%2Fg%2F1wtbw1tk!19sChIJkaXf5vfKvJURpNNnZZhNqIU?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Boedo 344, C1206 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 12–8 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Santy Rios",
+          "texto": "Excelente la calidad de autos que tiene, muy buen trato. 4 autos compre, nunca un problema, muy recomendable!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Maria elena Segovia",
+          "texto": "Lucas gracias por su empatia y calidez.Me tuve que desprender del auto de mi esposo.Se encargo de todos los detalles.Realizo una muy buena venta y la seriedad…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Diego Arriaga",
+          "texto": "Espectacular agencia de autos .Mi experiencia le fui a comprar un auto para mi hijo y termine comprando uno para mi hijo y cambie el mio por uno superior.Lo…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Pancho Jauregui",
+          "texto": "Muy buen lugar para comprar tu usado. Mí abuelo mí padre y yo siempre compramos autos en este lugar. Nunca un problema",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "AUTOMOTORES GALI",
+      "reseñas": "28",
+      "rating": "4.7",
+      "telefono": "1149232367",
+      "whatsapp": "https://wa.me/5491149232367",
+      "link_maps": "https://www.google.com/maps/place/AUTOMOTORES+GALI/data=!4m7!3m6!1s0x95bccbaf47f161a9:0x8146177df85dc1a!8m2!3d-34.638263!4d-58.4238825!16s%2Fg%2F11bycjq_0z!19sChIJqWHxR6_LvJURGtyF33dhFAg?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. La Plata 2010, C1250AAX Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 10 a.m.–2 p.m., 4–6:30 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "David Cabezas",
+          "texto": "Súper recomendable hace un mes y medio saque un auto de la agencia, el señor Hernán me acompaño para hacer el trámite la transferencia del auto, la atención es…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Mariano Germain",
+          "texto": "Excelente atención a cargo de Hernan, honestidad, calidez, predisposición superlativa. Un genio, 100% recomendable.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Rodrigo Cial",
+          "texto": "Fui atendido por Hernán, dueño de la agencia, una persona amable y con muy buena predisposición, respondió todas mis dudas respecto a la camioneta que me…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Jose Hernandez",
+          "texto": "Excelente atención de parte de Hernán Gali, compramos un auto con mí señora y fue muy muy atento y todo el tiempo predispuesto a resolver cualquier duda y…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Fuentes Automotores",
+      "reseñas": "24",
+      "rating": "4.8",
+      "telefono": "1162670612",
+      "whatsapp": "https://wa.me/5491162670612",
+      "link_maps": "https://www.google.com/maps/place/Fuentes+Automotores/data=!4m7!3m6!1s0x95bccb05ee08cabd:0x3de0915fbdc86bc8!8m2!3d-34.6348931!4d-58.4104742!16s%2Fg%2F11csrw5rth!19sChIJvcoI7gXLvJURyGvIvV-R4D0?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brasil 3299, C1260ABB Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Jose Alberto Serio",
+          "texto": "Excelente experiencia en Fuentes Automotores. Desde el primer contacto me atendieron con mucha seriedad y transparencia. Todo el proceso fue claro, sin…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Alina Di Lernia",
+          "texto": "Excelente atención! Super confiables. Hace años que compro y vendo con Alejandro. Siempre dejo todo en sus manos, sale todo rápido y sin complicaciones.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Silvia Mabel",
+          "texto": "Durante el mes de Enero último me contacté con Alejandro, titular de la concesionaria, aún estando el de vacaciones respondió a las consultas, a fin de ese mes…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "La Colectiva del Delta",
+          "texto": "A la edad que tengo he pasado por muchas compras y ventas de automóviles. Nunca en todas esas ocasiones he sido tan bien atendido como lo han hecho Alejandro y…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Vc Cars",
+      "reseñas": "19",
+      "rating": "4.5",
+      "telefono": "1149189366",
+      "whatsapp": "https://wa.me/5491149189366",
+      "link_maps": "https://www.google.com/maps/place/Vc+Cars/data=!4m7!3m6!1s0x95bccb98d1ec83f9:0x11f5a01e419b425d!8m2!3d-34.6513699!4d-58.4232231!16s%2Fg%2F11f2k24fgb!19sChIJ-YPs0ZjLvJURXUKbQR6g9RE?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Del Barco Centenera 3030, C1437 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Esteban Luis Militano",
+          "texto": "Una gran compra realizada. Andrés una persona correcta y lealtad.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Manuel Gomez",
+          "texto": "Excelente auto el que fui a ver si bien me decidí por otro modelo",
+          "estrellas": 4
+        },
+        {
+          "nombre": "Lucila Arocena",
+          "texto": "Tuvimos el privilegio de comprar un Chevrolet Prisma en esta agencia, fuimos muy bien atendidos y asesorados x el dueño Andrés, el vehículo está tal cual nos…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "martin russo",
+          "texto": "Excelente asesoramiento y atención. Muy recomendable. Hace un mes tengo mi auto y no tuve ningún problema",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "ROM NUEVOS",
+      "reseñas": "15",
+      "rating": "4.9",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/ROM+NUEVOS/data=!4m7!3m6!1s0x95a335003e1fd9bb:0xf3fc30bbbea6315c!8m2!3d-34.6173273!4d-58.3612974!16s%2Fg%2F11zh91ry2y!19sChIJu9kfPgA1o5URXDGmvrsw_PM?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Boulevard Rosario Vera Peñaloza 460, C1107 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "german gimenez",
+          "texto": "Tuvimos una experiencia muy linda en Doréar. Excelente atención, mucha amabilidad y todo estaba riquísimo. Además, aprovechamos para consultar por un vehículo…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gonzalo Pastorino",
+          "texto": "Excelente atención y seriedad! Recomendado 100%",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Dafne Techera",
+          "texto": "todo riquisimoooo",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juan De Marco",
+          "texto": "Excelente atención,merienda 10 puntos,!atención de las chicas muy agradables ,y buenos fierros!",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Río Negro",
+      "reseñas": "15",
+      "rating": "4.8",
+      "telefono": "1149213110",
+      "whatsapp": "https://wa.me/5491149213110",
+      "link_maps": "https://www.google.com/maps/place/R%C3%ADo+Negro/data=!4m7!3m6!1s0x95bccba9dc5e1c65:0x4eabd7f8e440d0f7!8m2!3d-34.634424!4d-58.4176979!16s%2Fg%2F1q5bpqn_k!19sChIJZRxe3KnLvJUR99BA5PjXq04?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Castro Barros 1802, C1238 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–8 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Camila Bellotti",
+          "texto": "Excelente servicio y atención al cliente. Lo recomiendo! Estoy contenta con la compra. Saludos!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Charly Griecco",
+          "texto": "Excelente atencion , muy buenos autos en exhibicion, 100% recomendable a la hora de comprar o vender. Muy honesto el dueño a la hora de ver los papeles de los…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Capo Reyes",
+          "texto": "Muy buena gente de confiar se hacen responsable de todo lo que se abla",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ali Sodor",
+          "texto": "Muy buena atención",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automovilesbaldoni",
+      "reseñas": "15",
+      "rating": "4.7",
+      "telefono": "1158660911",
+      "whatsapp": "https://wa.me/5491158660911",
+      "link_maps": "https://www.google.com/maps/place/Automovilesbaldoni/data=!4m7!3m6!1s0x95bccb05de19ef6b:0x7b678d846c40b94e!8m2!3d-34.6347028!4d-58.4112964!16s%2Fg%2F11j3vc3rdr!19sChIJa-8Z3gXLvJURTrlAbISNZ3s?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Chiclana 3324, C1260ACN Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Taller mecánico",
+      "horarios": "lun a vie 8 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Christian Rosa",
+          "texto": "Muy buena atención! Claro para explicar los problemas que tenia el auto y como los soluciono!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Agustin Tettamanti",
+          "texto": "Cumplió en tiempo y forma el trabajo previsto. Fue claro con las cosas que había que hacerle al auto y el porqué. Muy recomendable.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Julio Iacoboni",
+          "texto": "profesionalidad...,responsabilidad....te da garantia en el trabajo y honesto...lo recomiendo",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Valentina iacoboni",
+          "texto": "Excelente predisposición y atención, volvería sin dudarlo!",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Mazzeo garage",
+      "reseñas": "14",
+      "rating": "4.8",
+      "telefono": "1150586933",
+      "whatsapp": "https://wa.me/5491150586933",
+      "link_maps": "https://www.google.com/maps/place/Mazzeo+garage/data=!4m7!3m6!1s0x95bcb5f2b1d25a95:0xa55ecb874b784b3d!8m2!3d-34.6281646!4d-58.4051585!16s%2Fg%2F11fzqz8_t1!19sChIJlVrSsfK1vJURPUt4S4fLXqU?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Deán Funes 1524, C1244 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "Garay 4077",
+      "reseñas": "14",
+      "rating": "4.4",
+      "telefono": "1149237278",
+      "whatsapp": "https://wa.me/5491149237278",
+      "link_maps": "https://www.google.com/maps/place/Garay+4077/data=!4m7!3m6!1s0x95bccbaba335151f:0xda66e5647767902!8m2!3d-34.6317479!4d-58.4212509!16s%2Fg%2F1tgvftqn!19sChIJHxU1o6vLvJURAnl2R1Zupg0?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Juan de Garay 4077, C1256ABJ Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Adrian Santoro",
+          "texto": "Mecanico de los de antes Julio un gran tipo educado y te cobra lo justo y no te garca. Yo lo recomiendo sabe un monton es de la vieja escuela. Vayan despues…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gabriela Apfelbaum",
+          "texto": "Muy buena atención y buena calidad de la comida. Hay que tener paciencia los domingos a medio día mucha gente. Igual vale la pena esperar. Buenos precios y muy…",
+          "estrellas": 4
+        },
+        {
+          "nombre": "oscar bevilacqua",
+          "texto": "Buena atención y mejor trabajo de reparación automotriz. Muy recomendable.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juan Diaz",
+          "texto": "Buena atencion",
+          "estrellas": 4
+        }
+      ]
+    },
+    {
+      "nombre": "Docampo",
+      "reseñas": "13",
+      "rating": "5.0",
+      "telefono": "1161687202",
+      "whatsapp": "https://wa.me/5491161687202",
+      "link_maps": "https://www.google.com/maps/place/Docampo/data=!4m7!3m6!1s0x95bccb3c41793743:0x6163fa1b5b705349!8m2!3d-34.6333495!4d-58.3906098!16s%2Fg%2F1tg5_v3b!19sChIJQzd5QTzLvJURSVNwWxv6Y2E?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Entre Ríos 2153, C1134 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a mar 9:30 a.m.–6 p.m. · mié 9:30 a.m.–5 p.m. · jue a vie 9:30 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Claudio César. Gil.",
+          "texto": "Por el momento todo correcto y bien, hace poco días que conozca el lugar , puedo opinar solo por unos pocos tratos, pero en esos fue todo muy correctos y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Adrian M",
+          "texto": "De profesionalismo excelente, nos asesoró correctamente en todo momento, de total transparencia. Pudimos establecer rapidamente una relación de confianza ya…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Mauro Camaño",
+          "texto": "Excelente en todo momento, super atento y se notan los años de trayectoria en el rubro ya que nos asesoró super bien 👍",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Jorge Vidal",
+          "texto": "Excelente atención! Super confiable y recomendable. La asistencia perfecta que necesitaba.",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores J M",
+      "reseñas": "12",
+      "rating": "4.1",
+      "telefono": "5449185376",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Automotores+J+M/data=!4m7!3m6!1s0x95bccba3802e9a5d:0xa2c8c7e5c4e2deda!8m2!3d-34.6452105!4d-58.4254071!16s%2Fg%2F11fps45c0t!19sChIJXZougKPLvJUR2t7ixOXHyKI?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Gral. Francisco Fernández de la Cruz 1102, C1437 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9:30 a.m.–6:30 p.m. · sáb 10 a.m.–2:30 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "santiago caldas",
+          "texto": "Excelente servicio, muy contento con el auto que me vendieron. Los recomiendo 100%",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Tute Vazquez",
+          "texto": "Increible lugar, buen asesoramiento, buenos precios y amabilidad en general, super recomendables",
+          "estrellas": 5
+        },
+        {
+          "nombre": "jose alejandro mohamed",
+          "texto": "Excelente atención gente para recomendar y poder compar cualquier clase de automóvil",
+          "estrellas": 4
+        },
+        {
+          "nombre": "Ruben Dario Benitez",
+          "texto": "Muy buena consecionaria excelente atención.",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Paredes Automotores",
+      "reseñas": "11",
+      "rating": "4.2",
+      "telefono": "1168869053",
+      "whatsapp": "https://wa.me/5491168869053",
+      "link_maps": "https://www.google.com/maps/place/Paredes+Automotores/data=!4m7!3m6!1s0x95bccbd74aa859f5:0xa32748c1d8acb674!8m2!3d-34.6479098!4d-58.4573404!16s%2Fg%2F11byp84z_m!19sChIJ9VmoStfLvJURdLas2MFIJ6M?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Lafuente 1551, C1406EUE Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 10 a.m.–7 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Nicole Martinez",
+          "texto": "Una atención impecable, me trataron con mucho respeto y cordialidad Recomiendo totalmente.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Joi",
+          "texto": "Una persona honesta que nunca me defraudó. Eso es lo que mantiene a una persona en el rubro tan difícil y por supuesto del boca en boca de gente de bien.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "agustín Pepe",
+          "texto": "Ya le compré dos y sin problemas",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gabriel Elias",
+          "texto": "Para recomendar 100 x 100 confiable !!!!",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Diaz",
+      "reseñas": "10",
+      "rating": "4.6",
+      "telefono": "1160939308",
+      "whatsapp": "https://wa.me/5491160939308",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Diaz/data=!4m7!3m6!1s0x95bccb9006ca3a65:0x313b0928be827fb0!8m2!3d-34.6606338!4d-58.4289598!16s%2Fg%2F11c1tfdgvb!19sChIJZTrKBpDLvJURsH-CvigJOzE?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Int. Francisco Rabanal 2342, C1437 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 10 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Federico Rodriguez",
+          "texto": "Un capo la verdad , muy buena atención y re copado , el auto un lujo quede demasiado conforme 👏🏽👏🏽",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Alan Alan",
+          "texto": "Excelente atencion, excelente relacion costo-calidad de servicio. El dueño del taller, es un 10. Respetuoso, comprometido, profesional, y sobre todo sincero…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "morena Diaz Vilanova",
+          "texto": "Excelentes, muy profesionales y dedicados!!! 10/10",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Daniel Rodriguez",
+          "texto": "La atención especial, muy profesionales en mecánica y en trabajos de pintura, muy conforme.",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "AUTOMÓTORES FENIX Y AUTOMOTORES OCHOA",
+      "reseñas": "8",
+      "rating": "5.0",
+      "telefono": "1153748697",
+      "whatsapp": "https://wa.me/5491153748697",
+      "link_maps": "https://www.google.com/maps/place/AUTOM%C3%93TORES+FENIX+Y+AUTOMOTORES+OCHOA/data=!4m7!3m6!1s0x95bccec81d362ec1:0x76262f2b484d7b4d!8m2!3d-34.6965466!4d-58.4859294!16s%2Fg%2F11lz1pz8wd!19sChIJwS42HcjOvJURTXtNSCsvJnY?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Martín Ugarte 1215, B1768DSA Villa Celina, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "CARLOS GUERRA",
+          "texto": "Hola buenas estoy buscando auto con GNC",
+          "estrellas": 5
+        },
+        {
+          "nombre": "diego ezequiel diaz",
+          "texto": "Buena atencion y precios!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Eriick99 99",
+          "texto": "EXCELETE ATENCIÓN CUMPLEN CON TODO",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Castro Barros",
+      "reseñas": "5",
+      "rating": "5.0",
+      "telefono": "1130697743",
+      "whatsapp": "https://wa.me/5491130697743",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Castro+Barros/data=!4m7!3m6!1s0x95bccb0053dff225:0x92da02a4f4dfcc64!8m2!3d-34.634424!4d-58.4176979!16s%2Fg%2F11yt180p2c!19sChIJJfLfUwDLvJURZMzf9KQC2pI?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Castro Barros 1802, C1238 Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a jue 10 a.m.–8 p.m. · vie 10 a.m.–12 a.m. · sáb 12–8 a.m., 10 a.m.–1:30 p.m., 3–6:30 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Daiana Merino",
+          "texto": "Excelente atención, muy resolutivos.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "occovi occovi",
+          "texto": "Muy buena atención.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "robert coa",
+          "texto": "Excelente atención y personas",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gonzalo Emanuel Gaffuri",
+          "texto": "Excelente atención y trabajo",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Mercedes-Benz",
+      "reseñas": "5",
+      "rating": "4.8",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Mercedes-Benz/data=!4m7!3m6!1s0x95bcc9146ffa303f:0x945d4805f6e14587!8m2!3d-34.6639819!4d-58.4894329!16s%2Fg%2F11cs38w3tg!19sChIJPzD6bxTJvJURh0Xh9gVIXZQ?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Eva Perón 5952, C1439BSX Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Maria Ines Lissi",
+          "texto": "Ahí está el Señor representado por el padre Fabricio",
+          "estrellas": 5
+        },
+        {
+          "nombre": "fernando antonio Gallego",
+          "texto": "Seriedad responzabilidad y buen trato",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Cobo",
+      "reseñas": "5",
+      "rating": "4.4",
+      "telefono": "1153017722",
+      "whatsapp": "https://wa.me/5491153017722",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Cobo/data=!4m7!3m6!1s0x95bccba56578f055:0x4ca1fc281c729135!8m2!3d-34.6409469!4d-58.4267505!16s%2Fg%2F11b7qd1cqw!19sChIJVfB4ZaXLvJURNZFyHCj8oUw?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Cobo 746, C1424DEP Cdad. Autónoma de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Natali Amaya (amaya)",
+          "texto": "Excelente atencion, compre mi primer auto en ese lugar y la verdad que me aguilizaron todo.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gaston García",
+          "texto": "Excelente trato del dueño!! Muy confiable",
+          "estrellas": 5
+        }
+      ]
+    }
+  ]
+}
