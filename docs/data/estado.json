@@ -1,7 +1,3 @@
 {
-  "status": "in_progress",
-  "query": "Concesionario de autos · 20 barrios La Plata Argentina",
-  "started_at": "2026-12-13T00:04:01-03:00",
-  "started_at_label": "2026-12-13 00:04 (America/Buenos_Aires)",
-  "started_at_epoch": 1797131041
+  "status": "idle"
 }

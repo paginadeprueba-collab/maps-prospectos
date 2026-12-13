@@ -1,6 +1,40 @@
 {
   "searches": [
     {
+      "id": "20261213-000521_concesionario-de-autos-20-barrios-la-pla",
+      "query": "Concesionario de autos · 20 barrios La Plata Argentina",
+      "date": "20261213-000521",
+      "date_label": "2026-12-13 00:05 (America/Buenos_Aires)",
+      "n_raw": 347,
+      "n_limpio": 33,
+      "rubro": "Concesionario de autos",
+      "barrios": [],
+      "lugares": [
+        "Casco Urbano, La Plata, Argentina",
+        "City Bell, La Plata, Argentina",
+        "Manuel B. Gonnet, La Plata, Argentina",
+        "Villa Elisa, La Plata, Argentina",
+        "Tolosa, La Plata, Argentina",
+        "Los Hornos, La Plata, Argentina",
+        "Ringuelet, La Plata, Argentina",
+        "San Carlos, La Plata, Argentina",
+        "Villa Elvira, La Plata, Argentina",
+        "Altos de San Lorenzo, La Plata, Argentina",
+        "Melchor Romero, La Plata, Argentina",
+        "Abasto, La Plata, Argentina",
+        "Joaquín Gorina, La Plata, Argentina",
+        "Arturo Seguí, La Plata, Argentina",
+        "Lisandro Olmos, La Plata, Argentina",
+        "José Hernández, La Plata, Argentina",
+        "Barrio Norte, La Plata, Argentina",
+        "Parque Saavedra, La Plata, Argentina",
+        "La Loma, La Plata, Argentina",
+        "El Mondongo, La Plata, Argentina"
+      ],
+      "pais": "Argentina",
+      "file": "20261213-000521_concesionario-de-autos-20-barrios-la-pla.json"
+    },
+    {
       "id": "20261212-235339_concesionario-de-autos-9-barrios-caba",
       "query": "Concesionario de autos · 9 barrios CABA",
       "date": "20261212-235339",
