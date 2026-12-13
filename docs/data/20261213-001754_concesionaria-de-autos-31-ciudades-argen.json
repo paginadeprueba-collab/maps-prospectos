@@ -1,0 +1,1824 @@
+{
+  "id": "20261213-001754_concesionaria-de-autos-31-ciudades-argen",
+  "query": "Concesionaria de autos · 31 ciudades Argentina",
+  "date": "20261213-001754",
+  "date_label": "2026-12-13 00:17 (America/Buenos_Aires)",
+  "n_raw": 612,
+  "n_limpio": 58,
+  "rubro": "Concesionaria de autos",
+  "barrios": [],
+  "lugares": [
+    "Villa Gesell, Buenos Aires, Argentina",
+    "Monte Grande, Buenos Aires, Argentina",
+    "San Justo, Buenos Aires, Argentina",
+    "Berazategui Oeste, Buenos Aires, Argentina",
+    "Bella Vista, Buenos Aires, Argentina",
+    "Benavídez, Buenos Aires, Argentina",
+    "Boulogne Sur Mer, Buenos Aires, Argentina",
+    "Ciudad del Libertador General San Martín, Buenos Aires, Argentina",
+    "Ciudad Evita, Buenos Aires, Argentina",
+    "Ciudad Jardín Lomas del Palomar, Buenos Aires, Argentina",
+    "Del Viso, Buenos Aires, Argentina",
+    "Cuartel V, Buenos Aires, Argentina",
+    "Don Torcuato Este, Buenos Aires, Argentina",
+    "Don Torcuato Oeste, Buenos Aires, Argentina",
+    "Florida Oeste, Buenos Aires, Argentina",
+    "Francisco Álvarez, Buenos Aires, Argentina",
+    "General Pacheco, Buenos Aires, Argentina",
+    "González Catán, Buenos Aires, Argentina",
+    "Grand Bourg, Buenos Aires, Argentina",
+    "Gregorio de Laferrere, Buenos Aires, Argentina",
+    "Ingeniero Pablo Nogués, Buenos Aires, Argentina",
+    "Isidro Casanova, Buenos Aires, Argentina",
+    "Ituzaingó Centro, Buenos Aires, Argentina",
+    "Ituzaingó Sur, Buenos Aires, Argentina",
+    "Lanús Este, Buenos Aires, Argentina",
+    "Lanús Oeste, Buenos Aires, Argentina",
+    "Loma Hermosa, Buenos Aires, Argentina",
+    "Lomas del Mirador, Buenos Aires, Argentina",
+    "Llavallol, Buenos Aires, Argentina",
+    "Pablo Podestá, Buenos Aires, Argentina",
+    "Ramos Mejía, Buenos Aires, Argentina"
+  ],
+  "pais": "Argentina",
+  "prospects": [
+    {
+      "nombre": "Reggio Motos",
+      "reseñas": "640",
+      "rating": "4.5",
+      "telefono": "1170782020",
+      "whatsapp": "https://wa.me/5491170782020",
+      "link_maps": "https://www.google.com/maps/place/Reggio+Motos/data=!4m7!3m6!1s0x95bcc7db7f668a1b:0x474873c21e05d2ab!8m2!3d-34.6547559!4d-58.5627967!16s%2Fg%2F1wn34vz_!19sChIJG4pmf9vHvJURq9IFHsJzSEc?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. de Mayo 1406, B1704BVO Ramos Mejía, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario Honda",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 9 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Gus",
+          "texto": "Quiero agradecer a todo el equipo de Reggio Motos por la excelente atención y el servicio. Realicé la compra totalmente a distancia y se ocuparon de todo: el…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Diego soto",
+          "texto": "Excelente la atención y la buena predisposición de todo el equipo ! Fui desde Pilar a buscar mi moto y súper rápido todo.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Facundo Sanchez",
+          "texto": "Excelente atención personalizada por sus dueños, no dejan nada libre al azar, en mi caso me atendió Lore me asesoro en todo, termine llevando la moto de mis…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ricardo Pereira",
+          "texto": "Excelente concesionario de motos..acabo de comprar mi cb190 sin problemas,super rápido.. y lo mejor de todo es que me la trajeron a casa sin problemas y super…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Autoandina",
+      "reseñas": "517",
+      "rating": "4.0",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Autoandina/data=!4m7!3m6!1s0x95bcc61f99463b3f:0x62b01514f65b3cea!8m2!3d-34.6886137!4d-58.5568295!16s%2Fg%2F11v436d__z!19sChIJPztGmR_GvJUR6jxb9hQVsGI?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Diego Armando Maradona 3991 1754, B1754 San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Alejandro Villalobos",
+          "texto": "Impecable todo, excelente atencion y cumplieron con todo lo pactado, muy agradecido y conforme con mi compra.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Cecilia Villa",
+          "texto": "Excelente atención al público, el personal es de lujo, volví muy conforme con el servicio.",
+          "estrellas": 3
+        },
+        {
+          "nombre": "miguel angel Garcia",
+          "texto": "Me estafaron cuando tenía 18 años. Fui a comprar, caí con la publicidad que decía, solo con dni, y entrega asegurada en 3 cuota, el.vendedor me dijo anótate en…",
+          "estrellas": 1
+        },
+        {
+          "nombre": "Omar Veltri",
+          "texto": "Flojo. Caro y cada repuesto que vas a buscar no tienen. Si no es de un auto de los últimos 5 años, no tienen repuestos. Además caro, muy caro. Vas a otra…",
+          "estrellas": 2
+        }
+      ]
+    },
+    {
+      "nombre": "Aba Automotores",
+      "reseñas": "402",
+      "rating": "4.0",
+      "telefono": "1156674444",
+      "whatsapp": "https://wa.me/5491156674444",
+      "link_maps": "https://www.google.com/maps/place/Aba+Automotores/data=!4m7!3m6!1s0x95bca5afeeb5aded:0x8228428e36bca451!8m2!3d-34.4559238!4d-58.6396779!16s%2Fg%2F11flbq6kbt!19sChIJ7a217q-lvJURUaS8No5CKII?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Constituyentes 469, B1617 Gral. Pacheco, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 8 a.m.–5:30 p.m. · sáb 8 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Mario Segovia",
+          "texto": "Excelente servicio y atención al crié nte 😄,la verdad q los super recomiendo, m gusta la honestidad d su dueño y su gente, la atención d el vendedor Ciro,una…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Cirano2 Garcia2",
+          "texto": "Exente atención sale el pela una maza!!! Gran equipo siempre brindando lo mejor 👌 de lunes a sabado. Tu próxima moto o tu próximo auto sale de Aba, no vende…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Martin Francisco Perea",
+          "texto": "Tuve una excelente experiencia con ABA Automotores dejando vehículos en consignación para su venta. Todo el proceso fue muy dinámico, sencillo y transparente…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Maximo Aquino",
+          "texto": "Llevé mi moto para que la vendan en la agencia pensando que por el modelo y marca que era no se iba a vender y sorpresa, Agos se comunico conmigo que estaba…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Chery Taishan",
+      "reseñas": "217",
+      "rating": "4.1",
+      "telefono": "1154294311",
+      "whatsapp": "https://wa.me/5491154294311",
+      "link_maps": "https://www.google.com/maps/place/Chery+Taishan/data=!4m7!3m6!1s0x95bc91eeadca7add:0x5b8b43bcd2fa5c25!8m2!3d-34.6165346!4d-58.8509978!16s%2Fg%2F11f0kxwy6_!19sChIJ3XrKre6RvJURJVz60rxDi1s?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Colectora Sur Acceso Oeste, B1746 Francisco Alvarez, Buenos Aires, B1746 Francisco Alvarez, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a sáb 9 a.m.–7 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Agustin Madona",
+          "texto": "Muy buena atencion",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Javier De Llano",
+          "texto": "No estan mas , cerraron y no dice nada , asi que no vayan",
+          "estrellas": 1
+        },
+        {
+          "nombre": "Gabriel Pichel",
+          "texto": "Pésima atención, llevamos nuestra Tiggo 5 para hacer el service y quedó perdiendo aceite, la volvimos a llevar y tuvimos que esperar 4 horas reales a qué lo…",
+          "estrellas": 1
+        },
+        {
+          "nombre": "Ignacio Lespiaucq",
+          "texto": "Me robaron $4900, no vayan. Te venden y luego no te atienden. Pague la primer cuota y pasaron mas de 40 dias y no me agruparon, despues me querian cobrar…",
+          "estrellas": 1
+        }
+      ]
+    },
+    {
+      "nombre": "THE BEST (Luxury cars) - Agencia multimarca",
+      "reseñas": "176",
+      "rating": "4.1",
+      "telefono": "1158705036",
+      "whatsapp": "https://wa.me/5491158705036",
+      "link_maps": "https://www.google.com/maps/place/THE+BEST+%28Luxury+cars%29+-+Agencia+multimarca/data=!4m7!3m6!1s0x95bca139b2aabe4d:0xbcdc2bab742f91bf!8m2!3d-34.394039!4d-58.6602685!16s%2Fg%2F11clwdhwl2!19sChIJTb6qsjmhvJURv5EvdKsr3Lw?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Agustín M. García 9340, Benavidez, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun 9 a.m.–7 p.m. · mar a vie 9 a.m.–6 p.m. · sáb 9 a.m.–2 p.m.",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "AMcars automotores",
+      "reseñas": "173",
+      "rating": "4.8",
+      "telefono": "1127171228",
+      "whatsapp": "https://wa.me/5491127171228",
+      "link_maps": "https://www.google.com/maps/place/AMcars+automotores/data=!4m7!3m6!1s0x95bcc615fd5964db:0x167805c202edf402!8m2!3d-34.6924236!4d-58.5716221!16s%2Fg%2F11g7nvh5kc!19sChIJ22RZ_RXGvJURAvTtAsIFeBY?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas 5406, B1754FVZ San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9:30 a.m.–7 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Maxi Tsabazis",
+          "texto": "Seriedad y compromiso con el cliente. muy Recomendables",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Soluciones Numéricas",
+          "texto": "100% recomendables, muy transparentes, excelente trato y respetaron todo lo pactado",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ernesto colmenares",
+          "texto": "Son una empresa totalmente confiable, con una atención impecable desde el primer momento. Los trámites fueron rapidísimos y siempre demostraron un…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Aberturas Kin",
+          "texto": "Excelente experiencia en AM Cars automotores. Atención súper profesional, transparente y amable desde el primer momento. Me asesoraron en todo el proceso y…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Flama Autos",
+      "reseñas": "172",
+      "rating": "4.0",
+      "telefono": "1121952353",
+      "whatsapp": "https://wa.me/5491121952353",
+      "link_maps": "https://www.google.com/maps/place/Flama+Autos/data=!4m7!3m6!1s0x95a3292aede747c7:0x4baa9812d9816306!8m2!3d-34.757813!4d-58.206539!16s%2Fg%2F11bymxk22t!19sChIJx0fn7Sopo5URBmOB2RKYqks?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Mitre 1220, B1884 Berazategui Este, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun 9 a.m.–1 p.m., 2–7 p.m. · mar 9 a.m.–7 p.m. · mié a vie 9 a.m.–1 p.m., 2–7 p.m. · sáb 9 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Mauricio Soimer",
+          "texto": "Compre un VW Nivus, desde el comienzo fui atendido muy cordialmente por todos, toda la operación se realizó sin inconvenientes gracias a la disposicion de todo…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "julio alberto ponce",
+          "texto": "El viernes 8 de noviembre realice la compra de de un auto..ahi en el concesionario de av mitre...quiero agradecer la atencion que tubieron para conmigo al sr…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Sergio Adrian Coronel",
+          "texto": "Excelente 👌 atención y muy buen nivel de usados",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Matias Ayala",
+          "texto": "La verdad. Una VERGUENZAA hace 20 días compre un auto y me vine para mi ciudad y soplo junta. A los 20 días de comprarlo y por estar lejos me boludean hace más…",
+          "estrellas": 1
+        }
+      ]
+    },
+    {
+      "nombre": "BALTIERI AUTOMOTORES",
+      "reseñas": "129",
+      "rating": "4.4",
+      "telefono": "1120301060",
+      "whatsapp": "https://wa.me/5491120301060",
+      "link_maps": "https://www.google.com/maps/place/BALTIERI+AUTOMOTORES/data=!4m7!3m6!1s0x95a32ed19673bcd7:0xa99b2caa87fb570b!8m2!3d-34.7707062!4d-58.2446709!16s%2Fg%2F11dymtyntb!19sChIJ17xzltEuo5URC1f7h6osm6k?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Dardo Rocha 669, B1884 Berazategui Oeste, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Rodrigo Quevedo",
+          "texto": "Ayer 07/08/2026 gracias a Baltieri automotores pude cumplír un sueño, mi primer 0km todavía no caigo que ya lo tengo, super agradecido con el vendedor (Gastón)…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Hugo Santoro",
+          "texto": "La experiencia fue muy buena la atención de Luciano el vendedor excelente una persona seria y comprometido con su trabajo agradezco su atención y el auto una…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Lucas_ Ur",
+          "texto": "Compré mi auto y no solo que está hermoso que la atención de toda la gente fue impecable en especial Cristian el dueño un lujo me voy súper contento y lo bueno…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gabriel Velazquez",
+          "texto": "Es una lotería en autos el primero me.salio bien pero el segundo fue un desastre me vendieron ese focus a u. Precio de uno super cuidado pero no era así apenas…",
+          "estrellas": 2
+        }
+      ]
+    },
+    {
+      "nombre": "LEM 133 AUTOMOTORES",
+      "reseñas": "111",
+      "rating": "4.0",
+      "telefono": "1144410380",
+      "whatsapp": "https://wa.me/5491144410380",
+      "link_maps": "https://www.google.com/maps/place/LEM+133+AUTOMOTORES/data=!4m7!3m6!1s0x95bcc622d1b5fd55:0x85199bea58f7e409!8m2!3d-34.6882194!4d-58.5648716!16s%2Fg%2F1hc7d2srz!19sChIJVf210SLGvJURCeT3WOqbGYU?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas 4696, B1754 San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 8:30 a.m.–5:30 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Ángela Vasquez",
+          "texto": "Excelente atención, muy atentos a la hora de asesorarme. Atendido por sus dueños, recomendaré sin dudas, gracias.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gaston LASARTE",
+          "texto": "Muy buena experiencia. Elian brindó un asesoramiento excelente, con seriedad y compromiso durante todo el proceso. Totalmente recomendable.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "pez165",
+          "texto": "Nos encanta el asesoramiento y la buena disposicion siempre que vamos para consultar con mi familia. Recomiendado",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juan Pablo Giordano",
+          "texto": "Me encanta visitarlos ya que tienen movimiento continuo en autos y es de confianza de hace años. Gracias gente",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Francis Flis Broker",
+      "reseñas": "109",
+      "rating": "4.4",
+      "telefono": "1134300576",
+      "whatsapp": "https://wa.me/5491134300576",
+      "link_maps": "https://www.google.com/maps/place/Francis+Flis+Broker/data=!4m7!3m6!1s0x95bca5af5af10fc5:0x389eebdc3224007e!8m2!3d-34.4571151!4d-58.627006!16s%2Fg%2F11f61t98m4!19sChIJxQ_xWq-lvJURfgAkMtzrnjg?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Jose Hernandez 62, B1617 Gral. Pacheco, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Matias Nebbia",
+          "texto": "Muy buena atención excelente lugar",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gladys Castro",
+          "texto": "Muy buena atención te tratan muy bien y cordiales",
+          "estrellas": 5
+        },
+        {
+          "nombre": "miguel angel Lopez",
+          "texto": "exelente muy buena atencion",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Brian Emmanuel Colman",
+          "texto": "Muy buena experiencia, los chicos siempre a disposición todo muy claro y sencillo, en 20 días vendieron el auto de mi novia. Excelente.",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Doña Anita",
+      "reseñas": "104",
+      "rating": "4.5",
+      "telefono": "1131900025",
+      "whatsapp": "https://wa.me/5491131900025",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Do%C3%B1a+Anita/data=!4m7!3m6!1s0x95bc90bf14016c3b:0xff0d4bbf17acb33b!8m2!3d-34.5691182!4d-58.8480018!16s%2Fg%2F11clvrjs1k!19sChIJO2wBFL-QvJURO7OsF79LDf8?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Gral. Fructuoso Rivera 5528, B1746 Francisco Alvarez, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 9 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "miguel giunti",
+          "texto": "Excelente atención. Precio y producto",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Majo Guzmán",
+          "texto": "Muy buena atención!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "David gustavo Alvarez",
+          "texto": "Excelente atención calidad y muy comprometidos con sus clientes muchas gracias por todas la operaciones realizadas",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Daniel Acosta",
+          "texto": "Es un lugar Amplio y con gran variedad de vehiculos de todo tipo. No se tema peecios de venta y condiciones aun.",
+          "estrellas": 4
+        }
+      ]
+    },
+    {
+      "nombre": "Lago & Marin",
+      "reseñas": "96",
+      "rating": "4.3",
+      "telefono": "1153431500",
+      "whatsapp": "https://wa.me/5491153431500",
+      "link_maps": "https://www.google.com/maps/place/Lago+%26+Marin/data=!4m7!3m6!1s0x95bca48417590dd9:0x879f5aa4939c454e!8m2!3d-34.462736!4d-58.6278306!16s%2Fg%2F11bc6z8gny!19sChIJ2Q1ZF4SkvJURTkWck6Ran4c?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Boulogne Sur Mer 486 Loc 1, B1617 Gral. Pacheco, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7:30 p.m. · sáb 9 a.m.–12:30 p.m.",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "NINO AUTOMOTORES",
+      "reseñas": "82",
+      "rating": "4.6",
+      "telefono": "1146693470",
+      "whatsapp": "https://wa.me/5491146693470",
+      "link_maps": "https://www.google.com/maps/place/NINO+AUTOMOTORES/data=!4m7!3m6!1s0x95bcc67f41973e7d:0xa9f95354b569934f!8m2!3d-34.7176748!4d-58.5956943!16s%2Fg%2F11b7lhs5m7!19sChIJfT6XQX_GvJURT5NptVRT-ak?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas 8723, B1765ACE Isidro Casanova, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–1 p.m., 3:30–7:30 p.m. · sáb 9 a.m.–12:30 p.m.",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "Luma Cars",
+      "reseñas": "81",
+      "rating": "4.4",
+      "telefono": "1160147425",
+      "whatsapp": "https://wa.me/5491160147425",
+      "link_maps": "https://www.google.com/maps/place/Luma+Cars/data=!4m7!3m6!1s0x95bc9fdb6cdc1701:0x7066946bcd629715!8m2!3d-34.4376998!4d-58.8069536!16s%2Fg%2F11rf7w1r_1!19sChIJARfcbNufvJURFZdizWuUZnA?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. 12 de Octubre 9116, B1669 Del Viso, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 10 a.m.–6 p.m. · sáb 10:30 a.m.–3 p.m.",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "Capesa Saicfim",
+      "reseñas": "70",
+      "rating": "4.1",
+      "telefono": "1146669922",
+      "whatsapp": "https://wa.me/5491146669922",
+      "link_maps": "https://www.google.com/maps/place/Capesa+Saicfim/data=!4m7!3m6!1s0x95bcbc43ba7686d5:0xfd80d9506465eec5!8m2!3d-34.5541625!4d-58.6726204!16s%2Fg%2F1tmqskfs!19sChIJ1YZ2ukO8vJURxe5lZFDZgP0?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "INA, Av. Senador Morón 26, B1661 Bella Vista, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Manuela Romero Melzner",
+          "texto": "El mejor lugar en Bella Vista posta cargar GNC. Los empleados son muy amables y el precio está por debajo de la media.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Hector Seballes",
+          "texto": "Muy buena atención",
+          "estrellas": 5
+        },
+        {
+          "nombre": "ruben dario peñafiel",
+          "texto": "Muy buena atencion en los surtidores. Tiene un bar con excelente aire acondicionado y buena atencio.de muy simpáticas empleadad",
+          "estrellas": 4
+        },
+        {
+          "nombre": "Mercedes Pilar Bontempo",
+          "texto": "Excelente atención y puntualidad para el service",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Miguel",
+      "reseñas": "64",
+      "rating": "4.9",
+      "telefono": "1544747120",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Miguel/data=!4m7!3m6!1s0x95bcc381e8c91459:0x9d3efeb37daeb6ec!8m2!3d-34.7734078!4d-58.6503164!16s%2Fg%2F11hcvvzny8!19sChIJWRTJ6IHDvJUR7LaufbP-Pp0?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Mariano Acosta 4308, B1759MLB González Catán, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "JULIO MARCELO GATTI",
+          "texto": "Muy bien atendido x su propietario, variedad de vehiculos usados, como asi tambien valores de los mismos, muy buen asesoramiento, confianza plena en su…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "lucas cardozo",
+          "texto": "Un genio migue e hijo .. les compré una Chevrolet S10 y me acomodo todo para q pueda concretar la compra .. excelente atención y servicio todos los vehículos…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ariel Damian Liuzzi",
+          "texto": "Exelente atención pero ademas de eso los autos de 10 y todo claro sin vueltas, si queres comprar tu auto hacelo con la mayor confianza",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Celso Raul Serrano",
+          "texto": "Excelente atención por parte de Miguel y sus empleados, sobre todo honestos.",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "GS Selective Cars",
+      "reseñas": "61",
+      "rating": "4.9",
+      "telefono": "1160700430",
+      "whatsapp": "https://wa.me/5491160700430",
+      "link_maps": "https://www.google.com/maps/place/GS+Selective+Cars/data=!4m7!3m6!1s0x95bcc9bcabe45065:0xec4fade3f073ccf8!8m2!3d-34.6676307!4d-58.5522389!16s%2Fg%2F11s14g768d!19sChIJZVDkq7zJvJUR-Mxz8OOtT-w?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. General Enrique Mosconi 2118, B1766 San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 9 a.m.–1:30 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Ale Paez",
+          "texto": "¡Excelente experiencia! Compré mi auto aquí y el proceso fue Impecable de principio a fin.me asesoró de maravilla, resolvieron todas mis dudas y la entrega fue…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gaston Arrua",
+          "texto": "Exelente atención, me acompañaron en cada paso del proceso de la compra me explicaron y sacaron todas mis dudas, realmente muy recomendable! De 10 👌!!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Ignacio Gomez",
+          "texto": "Desde el primer día sacaron todas mis dudas, no tuvieron problema en que revise y scanee la camioneta antes de comprarla, y fueron siempre muy claros y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "maria celeste santos",
+          "texto": "No puedo estar más contenta, fui por un asesoramiento, y en esta oportunidad no compré, pero sé que mi próximo vehículo va a ser de acá! Muchas gracias Emi, de…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Nelson automoviles",
+      "reseñas": "57",
+      "rating": "4.6",
+      "telefono": "1139460710",
+      "whatsapp": "https://wa.me/5491139460710",
+      "link_maps": "https://www.google.com/maps/place/Nelson+automoviles/data=!4m7!3m6!1s0x95bcc62d3e20c59f:0x6b0c7fd08c369f28!8m2!3d-34.6709912!4d-58.5641713!16s%2Fg%2F11f_1055yl!19sChIJn8UgPi3GvJURKJ82jNB_DGs?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "B1754 San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 9 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Ramon Romero",
+          "texto": "Excelente atención y personas de parte del NELSON Y MAXI Siempre cambie mi auto en la misma cocesionaria desde el 2009 hasta 2020 todos los autos que ellos…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Marcelo Pereyra",
+          "texto": "Excelente trato ; calidad en los autos y confiable 100 %",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Claudio Valussi",
+          "texto": "Eh comprado en el lugar, recibí una excelente atención del Sr Maxi.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Jorge Dolesor",
+          "texto": "Muy buena gente,10 puntos en todo sentido,comercial y humano",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "DOS AVENIDAS AUTOMOTORES",
+      "reseñas": "56",
+      "rating": "4.3",
+      "telefono": "1130442572",
+      "whatsapp": "https://wa.me/5491130442572",
+      "link_maps": "https://www.google.com/maps/place/DOS+AVENIDAS+AUTOMOTORES/data=!4m7!3m6!1s0x95bcc5d5896b1ac5:0x4a91994fd9de53fa!8m2!3d-34.7205639!4d-58.5961204!16s%2Fg%2F11b7l8vfsz!19sChIJxRpridXFvJUR-lPe2U-ZkUo?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "FON, Av. Brig. Gral. Juan Manuel de Rosas 9078, B1757 Gregorio de Laferrere, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6:30 p.m. · sáb 9 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "DEBORA Aranda",
+          "texto": "Excelente atención !! Sobre todo confiables!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "omar lobos",
+          "texto": "Excelente lugar , muy recomendable desde el primer día nos ofrecieron la mejor de las posibilidades para poder acceder al vehículo siempre con amabilidad y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "yakelin arias",
+          "texto": "Muy buena atencion!! Muy amables y onestos..nos sentidos muy tranquilos en todo el proceso de compra!! Yaki y diego",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Mariana Vera",
+          "texto": "Excelente atención, super atentos en todo. Muy honestos y serviciales. Super recomendable y de confianza. Nos ofrecieron un Excelente precio por nuestra…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Omar",
+      "reseñas": "52",
+      "rating": "4.4",
+      "telefono": "1161451611",
+      "whatsapp": "https://wa.me/5491161451611",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Omar/data=!4m7!3m6!1s0x95bcc67f354a5111:0xd2566478a4971b7!8m2!3d-34.7171571!4d-58.5941932!16s%2Fg%2F11c1tfggs6!19sChIJEVFKNX_GvJURt3FJikdmJQ0?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "RN3 8636, B1765 Isidro Casanova, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 9 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Eduardo Hernandez",
+          "texto": "Muy buena atencion y buenos vehiculos",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Rafael Alvarez",
+          "texto": "Muy buena atención y asesoramiento, es la segunda vez que compro un vehículo ahi todo en excelente condiciones.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Eimi Ferreyra",
+          "texto": "muy buena atencion y asesoramiento , confiable y con buenos vehículos",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juancruz Ovejero",
+          "texto": "Buena atención y asesoramiento! Tuve la oportunidad de comprar mi camioneta y quede muy conforme!!",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "TONE AUTOS",
+      "reseñas": "50",
+      "rating": "4.1",
+      "telefono": "1158319953",
+      "whatsapp": "https://wa.me/5491158319953",
+      "link_maps": "https://www.google.com/maps/place/TONE+AUTOS/data=!4m7!3m6!1s0x95bcc62ae94fa29f:0xd3eb8f3f1a0f6711!8m2!3d-34.6690587!4d-58.5563141!16s%2Fg%2F11f_zprhbz!19sChIJn6JP6SrGvJUREWcPGj-P69M?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. General Enrique Mosconi 2445, B1704 Ramos Mejía, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Maximiliano Phipps",
+          "texto": "Antes de comprar mi vehículo en este lugar vi comentarios y quizá sea un poco de desinformación de alguien que no sabe mucho de autos al decir que venden malos…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Marina Margani",
+          "texto": "Muy Buena experiencia, para recomendar! Les compré una camioneta usada en excelentes condiciones, la operacion fue muy clara y rápida. Se encargaron de todo y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Robert",
+          "texto": "Buena experiencia!! Recibimos excelente trato de los chicos de venta quienes nos atendieron mostrándose muy atentos y teniendo mucha paciencia por ser mi…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Hugo",
+          "texto": "Quize entregar un peugeot 3008 en parte de pago x un auto usado y el vendedor m contestó q no está interesados son unos inútiles no pueden vender un peugeot…",
+          "estrellas": 1
+        }
+      ]
+    },
+    {
+      "nombre": "Wolf Motors",
+      "reseñas": "46",
+      "rating": "4.8",
+      "telefono": "1124634467",
+      "whatsapp": "https://wa.me/5491124634467",
+      "link_maps": "https://www.google.com/maps/place/Wolf+Motors/data=!4m7!3m6!1s0x95bcc968200d4a7d:0xa59bd108c3f16c04!8m2!3d-34.6618493!4d-58.5426069!16s%2Fg%2F11rbfpxn85!19sChIJfUoNIGjJvJURBGzxwwjRm6U?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Salta 84, lomas del mirador, B1752 Cdad. Autónoma de Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 10 a.m.–6:30 p.m. · sáb 10 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Aldana Alvarez",
+          "texto": "Una gestión impecable en todo sentido! Sus respuestas rápidas y el buen trato nos inspiraron confianza! Que bueno haberlos encontrado! Seguramente volveremos!…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "jose montedo",
+          "texto": "Muy recomendable Wolf Motors . Entregué mi vehículo y me llevé una Ecosport . Muy atentos Jessi y Renzo .",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Nicolas López",
+          "texto": "Compre mi primer auto con Wolf Motors y que decir! La verdad IMPECABLE. Son 100% confiables amables muyy atentos a todas las dudas que tengas. Estuvieron en…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juan Alberto Bonamusa",
+          "texto": "Excelente local, excelente atención de renzo, me tomo en parte se pago un scooter y fue muy pragmatico y simple para gestionar las trasnferencias y una vez que…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "RM automotores Pacheco",
+      "reseñas": "44",
+      "rating": "4.9",
+      "telefono": "1178388000",
+      "whatsapp": "https://wa.me/5491178388000",
+      "link_maps": "https://www.google.com/maps/place/RM+automotores+Pacheco/data=!4m7!3m6!1s0x95bca5001cb1df37:0x7c847916e7ecc7b4!8m2!3d-34.4564942!4d-58.627758!16s%2Fg%2F11xz98fpwy!19sChIJN9-xHAClvJURtMfs5xZ5hHw?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Hipólito Yrigoyen 381, B1617 Gral. Pacheco, Provincia de Buenos Aires, Argentina",
+      "categoria": "Agencia de registro de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 9 a.m.–2 a.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Silvia Caimmi",
+          "texto": "Excelente experiencia de principio a fin. Quiero agradecer especialmente a Sergio, Richard, Sebastián y Mauri por la excelente atención, el asesoramiento, la…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Mariana Cecilia Vila",
+          "texto": "Excelente experiencia de principio a fin. Muy buena atención, predisposición y acompañamiento. Se destaca la amabilidad, la transparencia y el compromiso con…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Pedro Horacio Beron",
+          "texto": "Exelente atención, asesoramiento y financiamiento buscando siempre la solución a cualquier inconveniente, los vehículos de primera y exelente estado. Muy…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Graciela Fátima Juarez",
+          "texto": "Hace apenas dos días que terminé todo el proceso de compra de mi automóvil, este proceso fue muy breve porque facilitaron todo estoy muy feliz, por la atención…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Falcar",
+      "reseñas": "44",
+      "rating": "4.4",
+      "telefono": "1146990018",
+      "whatsapp": "https://wa.me/5491146990018",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Falcar/data=!4m7!3m6!1s0x95bcc85fe56f4b25:0x187696610525102b!8m2!3d-34.6595832!4d-58.5307584!16s%2Fg%2F1hc0_mtp5!19sChIJJUtv5V_IvJURKxAlBWGWdhg?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. General Enrique Mosconi 410, B1752CXR Lomas del Mirador, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–12:30 p.m., 3–6:30 p.m. · sáb 9 a.m.–1 p.m.",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "Tu Autonet",
+      "reseñas": "43",
+      "rating": "4.4",
+      "telefono": "1131872040",
+      "whatsapp": "https://wa.me/5491131872040",
+      "link_maps": "https://www.google.com/maps/place/Tu+Autonet/data=!4m7!3m6!1s0x95bcbc41dd6f880d:0x7af3430ede551449!8m2!3d-34.5563327!4d-58.6693009!16s%2Fg%2F11cs3b1j31!19sChIJDYhv3UG8vJURSRRV3g5D83o?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Pres. Arturo Umberto Illia 965, B1661AAJ Bella Vista, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Cristian",
+          "texto": "Muy recomendado, la atención inmejorable. Muy buena selección de autos, un lujo todo",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Fletes Martin",
+          "texto": "Exelentes vehículos,compre un toyota étios en impecable estado y una muy buena atención de los chicos....",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Piriz Gabriel",
+          "texto": "Muy buenos coches ! Excelente atención del personal!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Miryam Campos",
+          "texto": "Excelente servicio y atención. Super transparente el proceso. Si buscas autos usados en excelente estado no dudes en visitarlos, son de suma confianza y…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Mosconi",
+      "reseñas": "43",
+      "rating": "4.3",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Mosconi/data=!4m7!3m6!1s0x95bcc939c8c7e0c1:0x5756d147946e938e!8m2!3d-34.6647825!4d-58.5432523!16s%2Fg%2F11qg5hz4z0!19sChIJweDHyDnJvJURjpNulEfRVlc?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. General Enrique Mosconi 1415, B1752CYB Lomas del Mirador, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 10 a.m.–6:30 p.m. · sáb 10 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Loris Crazy",
+          "texto": "Al momento de elegir un vehículo, sin dudas, elijo Automotores Mosconi, me acerque a consultar por un auto, me ofrecieron varios vehículos, di una vuelta en…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Brian Perez",
+          "texto": "Tuve Un Inconveniente Con El Auto Y Se Hicieron Cargo Al 100% Desde Los Empleados Hasta El Dueño Excelente Atención Se Lo recomiendo y Confíen Hermoso Lugar",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Griselda W",
+          "texto": "La atención excelente!! Muy amables! Lastima la parte de gestoria que no te resuelven los papeles. Meses esperando y siempre una excusa nueva, todo colgado!",
+          "estrellas": 3
+        },
+        {
+          "nombre": "Felipe perticaro",
+          "texto": "Me vendieron un vento muy lindo estéticamente. Todos los problemas estaban adentro.",
+          "estrellas": 2
+        }
+      ]
+    },
+    {
+      "nombre": "DA Automotores",
+      "reseñas": "39",
+      "rating": "4.8",
+      "telefono": "1131753721",
+      "whatsapp": "https://wa.me/5491131753721",
+      "link_maps": "https://www.google.com/maps/place/DA+Automotores/data=!4m7!3m6!1s0x95bcd3bc719286d1:0x286af5a00f161e29!8m2!3d-34.8096778!4d-58.4356362!16s%2Fg%2F11h0t8qbls!19sChIJ0YaScbzTvJURKR4WD6D1aig?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "1832 camino de cintura, 500 entre inca 600, B1836 Llavallol, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 9 a.m.–6:30 p.m. · sáb 9 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Sofia Daguerre",
+          "texto": "Excelente experiencia vendiendo mi Fiat Mobi. Todo fue rápido, claro y sin vueltas. Agustín y Diego hicieron que el proceso sea súper fácil. Recomendadísimos.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "DIEGO FUCHS",
+          "texto": "Muy recomendable y super atentos… el chico que me atendió muy lindo (agustin)",
+          "estrellas": 5
+        },
+        {
+          "nombre": "ivan kry",
+          "texto": "Muy buena atención pre y post venta. Cuentan con gestoria propia y los papeles salen más rápido 👍🏻",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Luis Alderete",
+          "texto": "Exelente atención , muy recomendable 👍🏼",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Martino Automóviles",
+      "reseñas": "37",
+      "rating": "4.4",
+      "telefono": "2255604488",
+      "whatsapp": "https://wa.me/5492255604488",
+      "link_maps": "https://www.google.com/maps/place/Martino+Autom%C3%B3viles/data=!4m7!3m6!1s0x959b60fbfa363da1:0x3290da0128483f5b!8m2!3d-37.2406998!4d-56.9763407!16s%2Fg%2F11c317dv8l!19sChIJoT02-vtgm5URWz9IKAHakDI?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Buenos Aires, Av. Circunvalación y, Villa Gesell, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Nelson Belizán",
+          "texto": "Acabo de comprar una Tiguan, excelente gestión de Mariano y su equipo. Super recomiendo. Le actualizaría la foto de la concesionaria porque la nueva está…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Fer Tassara",
+          "texto": "Excelente atención, hermoso edificio, tenes sillones y te invitan café mientras esperas, si necesitan hacer algo con su vehículo no duden en elegirlo.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Romi Schmidt",
+          "texto": "Excelente servicio, atención, súper recomendable!!! Me dan la tranquilidad y trasparencia que necesito!!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Claudio Giorgetti",
+          "texto": "Buena atención. No conseguí el vehículo que buscaba pero tuvieron muy buena predisposición.",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "WHI",
+      "reseñas": "35",
+      "rating": "4.1",
+      "telefono": "2320408486",
+      "whatsapp": "https://wa.me/5492320408486",
+      "link_maps": "https://www.google.com/maps/place/WHI/data=!4m7!3m6!1s0x95bc9eea0cc31f6d:0xe087e1de4993fb43!8m2!3d-34.4370245!4d-58.8016714!16s%2Fg%2F11fy07ss16!19sChIJbR_DDOqevJURQ_uTSd7hh-A?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Manuel Luis de Oliden 8365, B1669EPW Del Viso, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Marcelo Smith",
+          "texto": "Todo perfecto, dejé para vender mi auto y salió todo con normalidad, buena experiencia por parte de Heraldo.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Agustin Servidio",
+          "texto": "Muy buena la atencion y muy amable su personal, muy atentos con el comprador y un ambiente muy agradable.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Victor Raul Gonzalez Peña",
+          "texto": "Excelente autos y magnífica atención por todo el personal",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Carlos Pindar",
+          "texto": "Buenos vehiculos. Atencion mala. Me dio la impresion de que me estaban haciendo un favor al atenderme. Para darme el valor de un auto lo hicieron en un papel…",
+          "estrellas": 3
+        }
+      ]
+    },
+    {
+      "nombre": "IL AUTO Automotores",
+      "reseñas": "28",
+      "rating": "4.6",
+      "telefono": "5442900777",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/IL+AUTO+Automotores/data=!4m7!3m6!1s0x95bcd11da03dabf7:0x37fdcd92db430536!8m2!3d-34.8264542!4d-58.4787477!16s%2Fg%2F11g_zy1hyc!19sChIJ96s9oB3RvJURNgVD25LN_Tc?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Enrique Santamarina 1042, B1842AFX Monte Grande, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–1 p.m., 5–7 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Claudia Ponce",
+          "texto": "Excelente experiencia, me ayudaron en cada paso. Le dieron valor a mi usado y pude acceder a mi 0km. Super recomendable! Muchas gracias",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Sergio Gambuzza",
+          "texto": "El lugar para comprar tu vehículo, excelente atención, sin dudas van a salir muy conformes, precios y la mejor cotización",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Graciela Tebes",
+          "texto": "Muy buena atención y muy buenos autos",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Sebastian Volonte",
+          "texto": "Excelentes vehiculos y excelente atencion.. Los recomiendo infinitamente",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "MR AUTOMOVILES",
+      "reseñas": "28",
+      "rating": "4.6",
+      "telefono": "1156122273",
+      "whatsapp": "https://wa.me/5491156122273",
+      "link_maps": "https://www.google.com/maps/place/MR+AUTOMOVILES/data=!4m7!3m6!1s0x95bcc721c5caf2d5:0xa5f5d7ee84b73c83!8m2!3d-34.6409522!4d-58.5628356!16s%2Fg%2F11q98k3msx!19sChIJ1fLKxSHHvJURgzy3hO7X9aU?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Mariano Moreno 50, B1404 Ramos Mejía, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 10 a.m.–7 p.m. · sáb 10 a.m.–5 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "leonel matticoli",
+          "texto": "Mi única queja es que el auto al momento de la entrega el auto no estaba polarizado y era una condición de compra, lo hice notar y lo resolvieron de inmediato…",
+          "estrellas": 4
+        },
+        {
+          "nombre": "Nadia Provenzano",
+          "texto": "Quiero agradecerles a los chicos de MR Automóviles por ayudarme a cumplir el sueño de tener mi primer auto 0km. Destaco la atención de todos los empleados…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juanjo Gomez",
+          "texto": "Muy profesional todo y buena atención. La verdad lo recomiendo. Gracias!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Camila Jimenez",
+          "texto": "Muy recomendable. Me tomaron mi auto a buen precio",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Mpc Carros",
+      "reseñas": "27",
+      "rating": "4.7",
+      "telefono": "1146516430",
+      "whatsapp": "https://wa.me/5491146516430",
+      "link_maps": "https://www.google.com/maps/place/Mpc+Carros/data=!4m7!3m6!1s0x95bcc62c11fd0a7d:0xf49b222b4f4a2883!8m2!3d-34.6728153!4d-58.56066!16s%2Fg%2F1tnbm9sk!19sChIJfQr9ESzGvJURgyhKTysim_Q?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Pres. Dr. Arturo Umberto Illia 2060, B1754IUF San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Mariel Cabral",
+          "texto": "Excelentes ! Buena atención.. buena gente! Es el 2do. Auto que compro sin ningún problema. Sin ningún tramite que hacer. Todo completo con gestor inclusive ! Y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Miguel Perez",
+          "texto": "Excelente atencion . Variedad y sugerencia orientado a la necesidad del cliente",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Marcelo Villar",
+          "texto": "Excelente atención y muy buenas unidades",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Diego Banfi",
+          "texto": "Muy buena atencion",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "AUTOMOTORES CANAAN",
+      "reseñas": "26",
+      "rating": "4.8",
+      "telefono": "1139102770",
+      "whatsapp": "https://wa.me/5491139102770",
+      "link_maps": "https://www.google.com/maps/place/AUTOMOTORES+CANAAN/data=!4m7!3m6!1s0x95bcc7ce39e38b55:0x6b7bb1f064e5af12!8m2!3d-34.71614!4d-58.594291!16s%2Fg%2F11kgt3tdsb!19sChIJVYvjOc7HvJUREq_lZPCxe2s?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas, B1765 Isidro Casanova, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a jue 9 a.m.–6 p.m. · vie 9 a.m.–5:30 p.m. · sáb 9 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Yotta Byte",
+          "texto": "Les comparto a todos mi experiencia! yo vi una publicacion en FACEBOOK y me tope con la publicación del auto que quería, les hable y desde el día 1 fueron…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Carla Regner",
+          "texto": "Automotores Canaan: Gracias por su compromiso al ofrecer autos de la más alta calidad, acompañados de un servicio al cliente que combina profesionalismo…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Carlos Rodriguez",
+          "texto": "automotores CANAAN son gente de confianza y muy amables la verdad muy responsables en el acuerdo cuando conpras un vehículo son muy sinsero y muy amables como…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Sofía Corvalán",
+          "texto": "Excelente atención, muy profesionales, me simplificaron todos los trámites y en todo momento me resolvieron las dudas que tenía. Se ocuparon de todo muy…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Car Man",
+      "reseñas": "24",
+      "rating": "4.4",
+      "telefono": "1146693725",
+      "whatsapp": "https://wa.me/5491146693725",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Car+Man/data=!4m7!3m6!1s0x95bcc615ab173119:0xb4ecd6bd8f203ff4!8m2!3d-34.6949686!4d-58.5741511!16s%2Fg%2F11b7q30zts!19sChIJGTEXqxXGvJUR9D8gj73W7LQ?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Brig. General Juan Manuel de Rosas 2890, B1754FTU San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "guido ruben viñate",
+          "texto": "Muy buena atención y gente de confianza",
+          "estrellas": 5
+        },
+        {
+          "nombre": "hugo alarcon",
+          "texto": "Muy buena atención",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Sergio Martinez",
+          "texto": "Muy responsables y muy buena atencion !!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Julio Cesar Prado",
+          "texto": "Muy buena atención de los vendedores lo recomiendo",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Toto Automotores",
+      "reseñas": "22",
+      "rating": "4.5",
+      "telefono": "1154515364",
+      "whatsapp": "https://wa.me/5491154515364",
+      "link_maps": "https://www.google.com/maps/place/Toto+Automotores/data=!4m7!3m6!1s0x95bcc63df72b0d7f:0x7b6ea1380658b4ed!8m2!3d-34.691266!4d-58.5706476!16s%2Fg%2F11c6_grw6q!19sChIJfw0r9z3GvJUR7bRYBjihbns?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas 5195, B1754FVJ San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 9 a.m.–4 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Cristian Mercerat",
+          "texto": "Muy buena atención (por sus dueños) Gente responsable y cumplidora. Hace más de 5 años soy cliente satisfecho.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Dario Gonzalez",
+          "texto": "La mejor es un genio ...cómo te ayuda ...es lo mejor facha total",
+          "estrellas": 5
+        },
+        {
+          "nombre": "clara yan",
+          "texto": "Muy buena atención y confiabilidad",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Abel Gonzalez",
+          "texto": "Muy buen atención",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "AUTOMOTORES Rey de Reyes",
+      "reseñas": "20",
+      "rating": "4.9",
+      "telefono": "1141732714",
+      "whatsapp": "https://wa.me/5491141732714",
+      "link_maps": "https://www.google.com/maps/place/AUTOMOTORES+Rey+de+Reyes/data=!4m7!3m6!1s0x95bcc6791001a35d:0x1a2eb5cc96344057!8m2!3d-34.7145996!4d-58.5922305!16s%2Fg%2F11b7lsjszk!19sChIJXaMBEHnGvJURV0A0lsy1Lho?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas 8190, B1765ABY Isidro Casanova, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a sáb 9 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Juan Luis Viscarra",
+          "texto": "Su vendedor llamado Pablo es una persona que vende autos en perfecto estado , no me mintió con lo que me vendió , recomendable 100%",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Sigbizzy",
+          "texto": "Muchísima variedad de autos, todos en excelente condiciones con el cuidado que se debe!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Proxo The Resident",
+          "texto": "Muy buenos coches y a buen precio",
+          "estrellas": 5
+        },
+        {
+          "nombre": "jorge roldan",
+          "texto": "Todo joya",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Novo Automotores",
+      "reseñas": "20",
+      "rating": "4.9",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Novo+Automotores/data=!4m7!3m6!1s0x95bcc7838ab65b19:0xbb324c5ad7b8f5d6!8m2!3d-34.6611849!4d-58.5337239!16s%2Fg%2F11mrc0ctff!19sChIJGVu2ioPHvJUR1vW411pMMrs?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. General Enrique Mosconi 654, B1752CXT Lomas del Mirador, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Monica Rosmarino",
+          "texto": "Muy buena atención y asesoramiento de Cristian, Juan y Yamila, nos tomaron nuestro usado y pudimos concretar la compra de una berlingo, estamos muy…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Cristian Cisneros",
+          "texto": "La verdad excelente la atención, todos predispuestos a solucionar los problemas y que se entregue el vehículo como corresponde, Juan Cristian y Yamila uno más…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Luciano Diaz",
+          "texto": "Excelente atención! Muy confiable ! Gracias al vendedor Cristian y Juan por la predisposición y el buen trato, Super Recomendable !!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Karina Robledo",
+          "texto": "Los mejores de todos buena atención cordiavilidad y por sobre todo mucha confianza en lo que te dan sin mentirte y eso es bueno claros en todo un gusto haberme…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Nuñez Hermanos",
+      "reseñas": "19",
+      "rating": "5.0",
+      "telefono": "1146943094",
+      "whatsapp": "https://wa.me/5491146943094",
+      "link_maps": "https://www.google.com/maps/place/Nu%C3%B1ez+Hermanos/data=!4m7!3m6!1s0x95bcc678b303d6e7:0x51d2005b8cc4aff!8m2!3d-34.7175172!4d-58.5943153!16s%2Fg%2F11b7lsjwt2!19sChIJ59YDs3jGvJUR_0rMuAUgHQU?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Brig. General Juan Manuel de Rosas 8658, B1765ACQ Isidro Casanova, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–4 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Sebastian Avila",
+          "texto": "Excelente trato con los clientes. La verdad súper recomendables! 👍",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Cesar Nuñez",
+          "texto": "Un lugar de exelencia con muy buena atención respetó y sobre todas las cosas la humildad para con los clientes o interesados en adquorir una unidad .👏👏👏",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Orlando Avila",
+          "texto": "Muy buena atencion, compre un auto muy conforme",
+          "estrellas": 5
+        },
+        {
+          "nombre": "El Ari",
+          "texto": "Excelente lugar muy buenos autos",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores SuperSport",
+      "reseñas": "18",
+      "rating": "4.8",
+      "telefono": "1170375398",
+      "whatsapp": "https://wa.me/5491170375398",
+      "link_maps": "https://www.google.com/maps/place/Automotores+SuperSport/data=!4m7!3m6!1s0x95bcd3be615fefc1:0x53b44a9f5cfb23bd!8m2!3d-34.8102495!4d-58.4355066!16s%2Fg%2F11ddwxyyht!19sChIJwe9fYb7TvJURvSP7XJ9KtFM?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Camino de Cintura 536, 1828 Llavallol, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Mariano Bermudez",
+          "texto": "Los mejores precios y atencion ,papeles en regla ,super recomendables",
+          "estrellas": 5
+        },
+        {
+          "nombre": "cynthia luraschi",
+          "texto": "Super recomendable, excelente atención.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Mariano Moreno",
+          "texto": "Excelente atención vehículos de primera sobre todo la calides humana saludos a Lea y aLeandro padre muchas gracias",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gerónimo Puppo",
+          "texto": "Excelente atención y recomendables . Quede muy conforme con mi compra",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Taller mecánico Rutamar Automotores",
+      "reseñas": "17",
+      "rating": "4.8",
+      "telefono": "2255458264",
+      "whatsapp": "https://wa.me/5492255458264",
+      "link_maps": "https://www.google.com/maps/place/Taller+mec%C3%A1nico+Rutamar+Automotores/data=!4m7!3m6!1s0x959b60fd9fe55deb:0x8ab3b05f7d94a4fe!8m2!3d-37.24181!4d-56.9748773!16s%2Fg%2F11fjzb8m2y!19sChIJ613ln_1gm5UR_qSUfV-ws4o?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Buenos Aires, n1509 Villa Gesell, Provincia de Buenos Aires, Argentina",
+      "categoria": "Taller de reparación de automóviles",
+      "horarios": "lun a vie 9 a.m.–1 p.m., 3:30–8:30 p.m. · sáb 9 a.m.–1 p.m., 3:30–5 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Andres Fuentes",
+          "texto": "Voy desde que tengo uso de razón con mi papá, allá por 1984. Siempre excelente todo",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Emilio Oscar Romero",
+          "texto": "La verdad que lleve el auto .por una falla y que muy bien!! Parte destacar su buena atención!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Cristian Benedetto",
+          "texto": "Muy buena atención",
+          "estrellas": 5
+        },
+        {
+          "nombre": "entrenovaliente",
+          "texto": "Juan Manuel me atendió bárbaro , un lujo su laburo",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Cano Automotores",
+      "reseñas": "16",
+      "rating": "5.0",
+      "telefono": "1125871815",
+      "whatsapp": "https://wa.me/5491125871815",
+      "link_maps": "https://www.google.com/maps/place/Cano+Automotores/data=!4m7!3m6!1s0x95bcbd743a7d9329:0x186e9c2931f3792c!8m2!3d-34.5624396!4d-58.6836757!16s%2Fg%2F11zd2w79sz!19sChIJKZN9OnS9vJURLHnzMSmcbhg?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Moine 1429, B1661HYW Bella Vista, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de vehículos todoterreno",
+      "horarios": "lun 8 a.m.–8 p.m. · mar 3:30–6 p.m. · mié a jue 8 a.m.–8 p.m. · vie 3:30–6 p.m. · sáb a dom 8 a.m.–8 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Cecilia Ferreyra",
+          "texto": "La compra fue impecable, todo lo q se habló fue tal cual, y Nico un genio total muy confiable. Seguro seguiré comprando otro auto con el .❤️",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Valentina Chavez",
+          "texto": "Excelente atención por parte de Nico! Muy confiable, lo super recomiendo!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "marisa bautista",
+          "texto": "En cada transacción con Cano Automotores, mi experiencia fue excelente. Destaco la agilidad de gestión, la seriedad, la honestidad, la transparencia y la…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "fede chavez",
+          "texto": "Un genio Nico! super honesto y dedicado Lo recomiendo sin dudarlo",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "PEUGEOT AUTO DEL SOL",
+      "reseñas": "16",
+      "rating": "4.8",
+      "telefono": "1178606000",
+      "whatsapp": "https://wa.me/5491178606000",
+      "link_maps": "https://www.google.com/maps/place/PEUGEOT+AUTO+DEL+SOL/data=!4m7!3m6!1s0x95bcb1713c682d45:0x28feed9f1c97225b!8m2!3d-34.5339311!4d-58.5098085!16s%2Fg%2F11z8msmf4d!19sChIJRS1oPHGxvJURWyKXHJ_t_ig?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Bartolomé Mitre 1696, B1604AKW Florida Oeste, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario Peugeot",
+      "horarios": "lun a vie 10 a.m.–7 p.m. · sáb 10 a.m.–5 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Patricia Nora Pardo",
+          "texto": "Quiero destacar la excelente atención de la vendedora Milagros,cumplió con todo lo acordado e incluso la entrega fue en menos tiempo de lo que me había…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "karen ramirez",
+          "texto": "El mes que viene , dios mediante, estaré nuevamente en la sucursal. Voy a ir por 2 unidades. De todas las concesionarias que recorrí esta fue sin dudas la…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Augusto Marchese",
+          "texto": "Increíble la atención. Muy copado el seguimiento que te dan, Brisa la asesora una genia total. Mí primer 0km gracias a ellos.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Elizabeth Lick",
+          "texto": "Hola tuve la oportunidad que me atendiera Abigail y la súper recomiendo, amable, profesional, simpática. Despejo todas mis dudas y explico con mucha paciencia…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "JETOUR Ramos Mejía Motors",
+      "reseñas": "15",
+      "rating": "5.0",
+      "telefono": "1149195126",
+      "whatsapp": "https://wa.me/5491149195126",
+      "link_maps": "https://www.google.com/maps/place/JETOUR+Ramos+Mej%C3%ADa+Motors/data=!4m7!3m6!1s0x95bcc77715f863e3:0x9a2086add47e1d53!8m2!3d-34.6413402!4d-58.5689651!16s%2Fg%2F11z8h425wn!19sChIJ42P4FXfHvJURUx1-1K2GIJo?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Rivadavia 14308, B1704 Ramos Mejía, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 10 a.m.–5 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Sebastian Fernandez",
+          "texto": "Un lugar único , me atendieron de excelente manera . Compré una camioneta jetour x70. 100 % confiables y agradecido por cómo me asesoraron y me ayudaron en…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "JUAN ADRIEL",
+          "texto": "Quiero destacar especialmente la atención de Fernando, Darío y Cande del concesionario Jetour Ramos Mejía. Desde el primer momento tuvieron una excelente…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Oscar Cominguez",
+          "texto": "Estimado equipo de Ventas, quiero expresar mi más sincero agradecimiento por la atención recibida durante mi reciente visita a su concesionaria. Todo el…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "LARA RODRIGUEZ",
+          "texto": "Estoy feliz con mi auto Jetour x50 nuevo. Dario, Fernando y todo el personal de la agencia unos genios. Super operativos todo impecable rápido y una atención…",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Alvarez",
+      "reseñas": "14",
+      "rating": "4.9",
+      "telefono": "1133741928",
+      "whatsapp": "https://wa.me/5491133741928",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Alvarez/data=!4m7!3m6!1s0x95bcd19d0c4fe8f1:0x869d6655351c7a70!8m2!3d-34.8026516!4d-58.4767635!16s%2Fg%2F11f57bbl2v!19sChIJ8ehPDJ3RvJURcHocNVVmnYY?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Luciano Valette 120, B1842 Monte Grande, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "MUSICLAU Claudia Gimenez",
+          "texto": "Muy atentos",
+          "estrellas": 5
+        },
+        {
+          "nombre": "angeles Lanzillotta",
+          "texto": "Excelente atención. Miguel, el dueño, muy atento con todo. Tienen buenas opciones de financiamiento. Cuando tenga que cambiarlo, volveré.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Nora Almada",
+          "texto": "Excelente atención y muy buenas unidades",
+          "estrellas": 5
+        },
+        {
+          "nombre": "marioramon sanchez",
+          "texto": "Tranquilo, buena atención",
+          "estrellas": 4
+        }
+      ]
+    },
+    {
+      "nombre": "MOTORSCRED",
+      "reseñas": "13",
+      "rating": "5.0",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/MOTORSCRED/data=!4m7!3m6!1s0x95bcc700417f1d6b:0x8ce2cae6de59043a!8m2!3d-34.6796034!4d-58.5831948!16s%2Fg%2F11zkxdcsc9!19sChIJax1_QQDHvJUROgRZ3ubK4ow?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "BYN, Av. Monseñor Bufano 2004, B1754 San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "Frias Automotores",
+      "reseñas": "13",
+      "rating": "4.4",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Frias+Automotores/data=!4m7!3m6!1s0x95bcd39d02ef7089:0xf6bd03adc5bd64ff!8m2!3d-34.7866186!4d-58.4199197!16s%2Fg%2F11qg445xb4!19sChIJiXDvAp3TvJUR_2S9xa0DvfY?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Gral. Frías 2341, B1834 Llavallol, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9:30 a.m.–6 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Gui Ledesma",
+          "texto": "Muy buenos autos y excelente atención..!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Jorge Eugenio Jarmoluk",
+          "texto": "Excelente atención. Para tener en cuenta en el momento de comprar un auto usado.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Norberto Boiocchl",
+          "texto": "Exelente atención y predisposición para con el cliente. Buenos vehículos !",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Franco Silvestri",
+          "texto": "Tengan cuidado con esta agencia, revisen bien lo que compran, quede en ir a ver el auto, fui al otro dia, el auto estaba con las ruedas desinfladas sin…",
+          "estrellas": 1
+        }
+      ]
+    },
+    {
+      "nombre": "GG AUTOMOTORES",
+      "reseñas": "12",
+      "rating": "4.5",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/GG+AUTOMOTORES/data=!4m7!3m6!1s0x95bcd3435bc272cf:0x20cb1cba75f36dd0!8m2!3d-34.8213269!4d-58.469916!16s%2Fg%2F11fs_jsrv7!19sChIJz3LCW0PTvJUR0G3zdbocyyA?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Enrique Santamarina 301, B1842JOG Monte Grande, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a vie 8 a.m.–12 p.m., 2:30–7 p.m. · sáb 9 a.m.–4 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Lauty Hachelias",
+          "texto": "Excelente la atencion y la operacion en general de la compra del auto. Siempre muy buena predisposicion para ayudarte a que resuelvas cualquier inquietud o…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Mariano Flores Marchesano",
+          "texto": "Compren en esta agencia. Recomiendo. Me brindaron una muy buena experiencia de compra. La atención postventa es muy buena, siempre bien predispuestos para dar…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "jose grgorio hernandez rodriguez",
+          "texto": "Muy buena experiencia. Entregué mi Peugeot 208 año 2024 y me tomaron en muy buen valor y a la semana ya tenían mi camioneta Peugeot 2008 2025 0 km de verdad…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Mariano Pambukian",
+          "texto": "Excelente atención y asesoramiento, gran variedad de vehículos",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Autos Daniel",
+      "reseñas": "12",
+      "rating": "4.3",
+      "telefono": "1152480453",
+      "whatsapp": "https://wa.me/5491152480453",
+      "link_maps": "https://www.google.com/maps/place/Autos+Daniel/data=!4m7!3m6!1s0x95bcc8f6bdad7c5b:0x852ad97134f2f51f!8m2!3d-34.662453!4d-58.5249848!16s%2Fg%2F11cmr3kwcc!19sChIJW3ytvfbIvJURH_XyNHHZKoU?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Paso 2963, B1752 Lomas del Mirador, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 10 a.m.–6 p.m. · sáb 10 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Daniel. Olivan",
+          "texto": "Por la atención y calidad de sus autos",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Dalmiro Napo",
+          "texto": "Excelente atencion",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Diego Napoli",
+          "texto": "👍🏻",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Pepe",
+      "reseñas": "11",
+      "rating": "4.6",
+      "telefono": "2235479954",
+      "whatsapp": "https://wa.me/5492235479954",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Pepe/data=!4m7!3m6!1s0x95bcbc3291c85bcb:0xa61411395c1e47da!8m2!3d-34.5749757!4d-58.689517!16s%2Fg%2F11c5zwktcq!19sChIJy1vIkTK8vJUR2kceXDkRFKY?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "CMV, Av. Gaspar Campos 807, B1661 Bella Vista, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Rodolfo Maidana",
+          "texto": "Muy buena atencion",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Luis eduardo Rutz",
+          "texto": "Exelente trato con el cliente",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Juan pablo Araujo",
+          "texto": "Muy buena atención, y hermosos vehículos..",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Victoria Maidana",
+          "texto": "Buenos precios",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "LHLautos",
+      "reseñas": "10",
+      "rating": "4.9",
+      "telefono": "1136935586",
+      "whatsapp": "https://wa.me/5491136935586",
+      "link_maps": "https://www.google.com/maps/place/LHLautos/data=!4m7!3m6!1s0x95bcc915a6a72a39:0xb51344730c826d6a!8m2!3d-34.6654994!4d-58.5268177!16s%2Fg%2F11h7149804!19sChIJOSqnphXJvJURam2CDHNEE7U?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas 631, B1752 Lomas del Mirador, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9:30 a.m.–6 p.m. · sáb 9:30 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "María Celeste Antony",
+          "texto": "Super recomendable! Todo de diez.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gabriela Calzone",
+          "texto": "Súper recomendables por su predisposición y buen asesoramiento ante todas mis consultas.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Noelia Bogado",
+          "texto": "Muy recomendable. Serios y cumplidores con todo!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Gustavo Araujo",
+          "texto": "Excelente atención!!!...",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Automotores Nahuel",
+      "reseñas": "10",
+      "rating": "4.3",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Automotores+Nahuel/data=!4m7!3m6!1s0x95bcc4f2a11b6acb:0x9a0ba178a905ea7d!8m2!3d-34.7757625!4d-58.6217665!16s%2Fg%2F11dxkwb33d!19sChIJy2obofLEvJURfeoFqXihC5o?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "B1758HQR, Av. Brig. Gral. Juan Manuel de Rosas 15716-15798, B1758HQR González Catán, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9:30 a.m.–6 p.m. · sáb 9:30 a.m.–1 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Marina 10",
+          "texto": "Muy buena atencion",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Euge sader",
+          "texto": "Buen surtido",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "A Lo Tano Automotores",
+      "reseñas": "9",
+      "rating": "4.4",
+      "telefono": "1144826661",
+      "whatsapp": "https://wa.me/5491144826661",
+      "link_maps": "https://www.google.com/maps/place/A+Lo+Tano+Automotores/data=!4m7!3m6!1s0x95bcc622dfa4384d:0x741f927aa8e96083!8m2!3d-34.6874311!4d-58.5645234!16s%2Fg%2F11c57m28fk!19sChIJTTik3yLGvJURg2DpqHqSH3Q?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "FVD, Av. Brig. Gral. Juan Manuel de Rosas 4595, B1754 San Justo, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–6 p.m. · sáb 9 a.m.–2 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Juan Manuel Ferrarotti",
+          "texto": "Excelente atención la de Omar. Compre un auto y no tuve problemas.totalmente recomendable",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Maria Figueredo",
+          "texto": "Buena atención, cumplió con los tiempos pactados reparación sin complicaciones",
+          "estrellas": 4
+        },
+        {
+          "nombre": "Violeta Pachielat",
+          "texto": "Compré un auto que resultó ser un caño. Nunca tuve un problema.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Fabian Oliva",
+          "texto": "Muy buena gente , lo recomiendo.",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Hv Automotores",
+      "reseñas": "7",
+      "rating": "5.0",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/Hv+Automotores/data=!4m7!3m6!1s0x95bcd1000e64d913:0x6a092fc24cda80ae!8m2!3d-34.8248796!4d-58.4765367!16s%2Fg%2F11x6wshg9w!19sChIJE9lkDgDRvJURroDaTMIvCWo?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "B1842 Monte Grande, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionaria MG",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Ernesto Bianco",
+          "texto": "Compramos una sandero 2015, en principio nos atendio horacio y siguio la venta y entrega AGUSTIN (excelente atención y muy comprometido con todo hasta el…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "xizor -ᴄм-",
+          "texto": "Buenas tardes! Compramos un auto, excelente atención. Cumplieron en los tiempos de entrega del auto! Muy atento Agustín brindando muy buena atención personal y…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Silvia Carrizo",
+          "texto": "Bueno nosotros compramos una Ecosport la verdad está impecable ,tienen una atención exelente y x sobretodo son personas honestas te asesoran muy bien Nosotros…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Brian Ariel",
+          "texto": "Excelente atención. Fui con la intención de permutar el vehículo, me cotizaron muy bien el auto y pude acceder al que quería.",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "A.d.s cars",
+      "reseñas": "6",
+      "rating": "4.8",
+      "telefono": "1133001795",
+      "whatsapp": "https://wa.me/5491133001795",
+      "link_maps": "https://www.google.com/maps/place/A.d.s+cars/data=!4m7!3m6!1s0x95bcc7ccc97de013:0x46378bc1dd364d4f!8m2!3d-34.7060442!4d-58.5842829!16s%2Fg%2F11fmdxq2j5!19sChIJE-B9yczHvJURT0023cGLN0Y?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "La Haya 2910, B1765IAJ Isidro Casanova, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a sáb 9:30 a.m.–7 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "fernando tasin",
+          "texto": "Exelente atención y trato",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Samir Jovanovich",
+          "texto": "Muy Buena Atencion. Y Excelente autos.",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Dario Di Paola",
+          "texto": "genio los chicos",
+          "estrellas": 4
+        }
+      ]
+    },
+    {
+      "nombre": "Area Automotores",
+      "reseñas": "6",
+      "rating": "4.3",
+      "telefono": "1123516324",
+      "whatsapp": "https://wa.me/5491123516324",
+      "link_maps": "https://www.google.com/maps/place/Area+Automotores/data=!4m7!3m6!1s0x95bcc53a3b8b7b6d:0xcf07ce968a0d6fe0!8m2!3d-34.7625409!4d-58.633071!16s%2Fg%2F11s3xss27l!19sChIJbXuLOzrFvJUR4G8NipbOB88?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Senguel 6835, B1759 González Catán, Provincia de Buenos Aires, Argentina",
+      "categoria": "Compraventa de automóviles",
+      "horarios": "lun a jue 9 a.m.–6 p.m. · vie Abierto las 24 horas · sáb 9 a.m.–3:15 p.m.",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "CGMCARROS automoviles",
+      "reseñas": "5",
+      "rating": "5.0",
+      "telefono": "1144446668",
+      "whatsapp": "https://wa.me/5491144446668",
+      "link_maps": "https://www.google.com/maps/place/CGMCARROS+automoviles/data=!4m7!3m6!1s0x95bcc940976ce159:0xe06bcd897808d9cb!8m2!3d-34.6636327!4d-58.5474679!16s%2Fg%2F11xfrp1lpt!19sChIJWeFsl0DJvJURy9kIeInNa-A?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av Villegas 598 esquina Pringles lomas del mirador, B1752 Cdad. Autónoma de Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "categoria": "Mercado de automóviles",
+      "horarios": "",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Guillermo Epiro",
+          "texto": "CLAUDIO EL DUEÑO UNA PERSONA EN QUIEN SE PUEDE CONFIAR , HICE VARIAS OPERACIONES CON EL OBTENIENDO LOS MEJORES RESULTADOS, ACTUALMENTE DISFRUTO DE UNA PEUGEOT…",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Luciano Muscina",
+          "texto": "Súper recomendable y de confianza Claudio !!!",
+          "estrellas": 5
+        },
+        {
+          "nombre": "claudio feraro",
+          "texto": "Amabilidad claridad y muy buena predisposición Muy recomendable",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "AUTOMOTORES DJN",
+      "reseñas": "5",
+      "rating": "5.0",
+      "telefono": "",
+      "whatsapp": "",
+      "link_maps": "https://www.google.com/maps/place/AUTOMOTORES+DJN/data=!4m7!3m6!1s0x95bcc9004f08857f:0x3709524fff63514f!8m2!3d-34.6676311!4d-58.5319979!16s%2Fg%2F11z_7vl5dy!19sChIJf4UITwDJvJURT1Fj_09SCTc?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas 1027, B1752DRK Lomas del Mirador, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a sáb 10 a.m.–7 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "Flavia Cristo",
+          "texto": "Muy buen asesoramiento",
+          "estrellas": 5
+        },
+        {
+          "nombre": "gypsy Cristian rdr",
+          "texto": "Excelente atención y precios",
+          "estrellas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "AUTOMOTORES F1",
+      "reseñas": "5",
+      "rating": "4.8",
+      "telefono": "1124632128",
+      "whatsapp": "https://wa.me/5491124632128",
+      "link_maps": "https://www.google.com/maps/place/AUTOMOTORES+F1/data=!4m7!3m6!1s0x95bcc678d34d5815:0x84f96c1fc13ab52e!8m2!3d-34.7151184!4d-58.5933989!16s%2Fg%2F11b7m98gqd!19sChIJFVhN03jGvJURLrU6wR9s-YQ?authuser=0&hl=es&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "direccion": "Av. Brig. Gral. Juan Manuel de Rosas, B1765 Isidro Casanova, Provincia de Buenos Aires, Argentina",
+      "categoria": "Concesionario de automóviles",
+      "horarios": "lun a vie 9 a.m.–7 p.m. · sáb 9 a.m.–3 p.m.",
+      "pais": "Argentina",
+      "reseñas_texto": [
+        {
+          "nombre": "MIA PAZ",
+          "texto": "Hola, alguien sabe si siguen en el mismo lugar o cambiar de galpon? No me puedo comunicar con el numero q aparace en google. Gracias",
+          "estrellas": 5
+        },
+        {
+          "nombre": "Emiliana González",
+          "texto": "Muy buena atención del vendedor Enrique 👍",
+          "estrellas": 4
+        },
+        {
+          "nombre": "Tatiana Aquino",
+          "texto": "Excelente",
+          "estrellas": 5
+        }
+      ]
+    }
+  ]
+}
