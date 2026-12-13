@@ -1,6 +1,39 @@
 {
   "searches": [
     {
+      "id": "20261212-212743_concesionaria-de-autos-20-barrios-caba",
+      "query": "Concesionaria de autos · 20 barrios CABA",
+      "date": "20261212-212743",
+      "date_label": "2026-12-12 21:27 (America/Buenos_Aires)",
+      "n_raw": 539,
+      "n_limpio": 53,
+      "rubro": "Concesionaria de autos",
+      "barrios": [
+        "Palermo",
+        "Belgrano",
+        "Núñez",
+        "Saavedra",
+        "Colegiales",
+        "Coghlan",
+        "Villa Urquiza",
+        "Recoleta",
+        "Retiro",
+        "San Nicolás",
+        "Monserrat",
+        "San Telmo",
+        "Balvanera",
+        "Almagro",
+        "Caballito",
+        "Villa Crespo",
+        "Chacarita",
+        "Puerto Madero",
+        "Constitución",
+        "San Cristóbal"
+      ],
+      "lugares": [],
+      "file": "20261212-212743_concesionaria-de-autos-20-barrios-caba.json"
+    },
+    {
       "id": "20261210-023647_concesionario-de-autos-18-barrios-caba",
       "query": "Concesionario de autos · 18 barrios CABA",
       "date": "20261210-023647",
