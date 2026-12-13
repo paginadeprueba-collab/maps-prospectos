@@ -1,3 +1,7 @@
 {
-  "status": "idle"
+  "status": "in_progress",
+  "query": "Concesionario de autos · 9 barrios CABA",
+  "started_at": "2026-12-12T23:50:29-03:00",
+  "started_at_label": "2026-12-12 23:50 (America/Buenos_Aires)",
+  "started_at_epoch": 1797130229
 }
