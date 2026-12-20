@@ -1,3 +1,7 @@
 {
-  "status": "idle"
+  "status": "in_progress",
+  "query": "plomeros · 32 barrios CABA",
+  "started_at": "2026-12-20T16:21:44-03:00",
+  "started_at_label": "2026-12-20 16:21 (America/Buenos_Aires)",
+  "started_at_epoch": 1797794504
 }
