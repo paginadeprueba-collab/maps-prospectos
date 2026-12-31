@@ -135,6 +135,11 @@
           "variantes": ["panadería", "panaderías", "confitería"]
         },
         {
+          "nombre": "cafeterías",
+          "alias": ["cafés", "café", "coffee shop", "coffee shops"],
+          "variantes": ["cafetería", "cafeterías", "café", "cafés", "coffee shop", "coffee shops", "café de especialidad"]
+        },
+        {
           "nombre": "kioscos",
           "variantes": ["kiosco", "kioscos", "maxikiosco"],
           "latam": ["minimarket", "tienda de abarrotes", "kiosco"],

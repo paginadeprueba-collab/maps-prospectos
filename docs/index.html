@@ -1135,19 +1135,53 @@
       btn.dataset.yaTitle = "1";
     }
 
+    function hitsBarrioIndex(items, barrio) {
+      const key = normKey(barrio);
+      if (!key || !items || !items.length) return [];
+      const publicados = [];
+      const locales = [];
+      items.forEach((c) => {
+        const coincide = (c.barrios || []).some((b) => normKey(b) === key);
+        if (!coincide) return;
+        if (c.local) locales.push(c);
+        else publicados.push(c);
+      });
+      return publicados.length ? publicados : locales;
+    }
+
+    function hitsLugarIndex(items, lugar) {
+      const key = normKey(lugar);
+      if (!key || !items || !items.length) return [];
+      return items.filter((c) => (c.lugares || []).some((l) => normKey(l) === key));
+    }
+
     function pintarYa() {
       const rubro = (el("rubroBox") && el("rubroBox").value || "").trim();
+      // Canonicalizar cada entrada del historial una sola vez por actualización.
+      const porRubro = new Map();
+      historial.forEach((c) => {
+        const key = canonicalRubro(c.rubro);
+        if (!key) return;
+        if (!porRubro.has(key)) porRubro.set(key, []);
+        porRubro.get(key).push(c);
+      });
+      const rubroKey = canonicalRubro(rubro);
+      const historialRubro = porRubro.get(rubroKey) || [];
+
       document.querySelectorAll(".chip-rubro").forEach((btn) => {
-        pintarChipYa(btn, hitsRubro(btn.dataset.rubro || btn.childNodes[0].textContent || ""));
+        const nombre = btn.dataset.rubro || btn.childNodes[0].textContent || "";
+        const items = porRubro.get(canonicalRubro(nombre)) || [];
+        const hits = items.filter((c) => ((c.barrios || []).length || (c.lugares || []).length || c.query));
+        pintarChipYa(btn, hits);
       });
       document.querySelectorAll(".chip-barrio:not(.chip-ciudad):not(.chip-ciudad-grupo)").forEach((btn) => {
-        const barrio = btn.getAttribute("data-barrio");
-        pintarChipYa(btn, rubro ? hitsRubroBarrio(rubro, barrio) : []);
+        pintarChipYa(btn, rubro ? hitsBarrioIndex(historialRubro, btn.getAttribute("data-barrio")) : []);
       });
       document.querySelectorAll(".chip-ciudad").forEach((btn) => {
-        pintarChipYa(btn, rubro ? hitsRubroLugar(rubro, btn.getAttribute("data-lugar")) : []);
+        pintarChipYa(btn, rubro ? hitsLugarIndex(historialRubro, btn.getAttribute("data-lugar")) : []);
       });
-      pintarYaLatam(rubro);
+      pintarYaLatam(rubro, historialRubro);
+
       const box = el("yaResumen");
       if (!box) return;
       if (!rubro) {
@@ -1155,7 +1189,12 @@
         box.textContent = "";
         return;
       }
-      const barriosYa = ALL_BARRIOS.filter((b) => hitsRubroBarrio(rubro, b).length);
+      const hitsPorBarrio = new Map();
+      ALL_BARRIOS.forEach((b) => {
+        const hits = hitsBarrioIndex(historialRubro, b);
+        if (hits.length) hitsPorBarrio.set(b, hits);
+      });
+      const barriosYa = [...hitsPorBarrio.keys()];
       if (!barriosYa.length) {
         box.classList.add("hidden");
         box.textContent = "";
@@ -1165,7 +1204,7 @@
       const resto = barriosYa.length > 4 ? " y " + (barriosYa.length - 4) + " más" : "";
       let ultimo = null;
       barriosYa.forEach((b) => {
-        hitsRubroBarrio(rubro, b).forEach((h) => {
+        (hitsPorBarrio.get(b) || []).forEach((h) => {
           const clave = String(h.date || h.fecha || "");
           if (!ultimo || clave > String(ultimo.date || ultimo.fecha || "")) ultimo = h;
         });
@@ -1175,6 +1214,15 @@
         "En amarillo: " + rubro + " ya lo buscaste en " + muestra + resto + "." +
         detalle + " Si querés, podés elegirlo otra vez.";
       box.classList.remove("hidden");
+    }
+
+    let pintarYaTimer = null;
+    function programarPintarYa() {
+      if (pintarYaTimer) clearTimeout(pintarYaTimer);
+      pintarYaTimer = setTimeout(() => {
+        pintarYaTimer = null;
+        pintarYa();
+      }, 180);
     }
 
     let searchStartedAt = 0;
@@ -1512,14 +1560,15 @@
       updateLatMeta();
       return true;
     }
-    function pintarYaLatam(rubro) {
+    function pintarYaLatam(rubro, historialRubro) {
       const r = latRegion();
+      const items = historialRubro || [];
       document.querySelectorAll("#latCiudades .chip-ciudad-grupo").forEach((btn) => {
         const c = btn.getAttribute("data-ciudad");
         let hits = [];
         if (rubro && r) {
           [{ ciudad: c, region: r.nombre }].concat(FabricaLatam.barriosDe(r, c).map((b) => ({ ciudad: c, region: r.nombre, barrio: b })))
-            .forEach((x) => { hits = hits.concat(hitsRubroLugar(rubro, latLugar(x))); });
+            .forEach((x) => { hits = hits.concat(hitsLugarIndex(items, latLugar(x))); });
         }
         pintarChipYa(btn, hits);
       });
@@ -2882,7 +2931,7 @@
           c.classList.toggle("active", normKey(c.dataset.rubro || "") === normKey(el("rubroBox").value));
         });
         updateBarrioMeta();
-        pintarYa();
+        programarPintarYa();
       });
     }
     if (el("chkProfunda")) {
