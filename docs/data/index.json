@@ -1,6 +1,38 @@
 {
   "searches": [
     {
+      "id": "20261231-000036_cafeterias-19-barrios-caba",
+      "query": "cafeterías · 19 barrios CABA",
+      "date": "20261231-000036",
+      "date_label": "2026-12-31 00:00 (America/Buenos_Aires)",
+      "n_raw": 2316,
+      "n_limpio": 288,
+      "rubro": "cafeterías",
+      "barrios": [
+        "Flores",
+        "Floresta",
+        "Villa Luro",
+        "Liniers",
+        "Mataderos",
+        "Villa Devoto",
+        "Villa del Parque",
+        "Villa Santa Rita",
+        "Monte Castro",
+        "Vélez Sársfield",
+        "Versalles",
+        "Villa Real",
+        "Agronomía",
+        "Parque Chas",
+        "La Paternal",
+        "Villa Ortúzar",
+        "Villa Pueyrredón",
+        "Villa General Mitre",
+        "Parque Avellaneda"
+      ],
+      "lugares": [],
+      "file": "20261231-000036_cafeterias-19-barrios-caba.json"
+    },
+    {
       "id": "20261220-162553_plomeros-32-barrios-caba",
       "query": "plomeros · 32 barrios CABA",
       "date": "20261220-162553",

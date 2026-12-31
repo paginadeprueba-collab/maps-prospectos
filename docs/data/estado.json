@@ -1,7 +1,3 @@
 {
-  "status": "in_progress",
-  "query": "cafeterías · 19 barrios CABA",
-  "started_at": "2026-12-30T23:57:06-03:00",
-  "started_at_label": "2026-12-30 23:57 (America/Buenos_Aires)",
-  "started_at_epoch": 1798685826
+  "status": "idle"
 }
