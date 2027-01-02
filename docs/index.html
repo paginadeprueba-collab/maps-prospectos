@@ -3038,7 +3038,14 @@
     loadIndex(false)
       .then(() => Promise.all([loadCatalogo(), loadZonasLatam(), rebuildSeenLinks(), retomarBusquedaEnCurso()]))
       .then(() => loadHistorial())
-      .then(route);
+      .then(() => {
+        // Al abrir la aplicación, no restaurar una ficha de búsqueda antigua.
+        // El historial sigue disponible en la pantalla principal.
+        if (/^#\/s\//.test(location.hash)) {
+          history.replaceState(null, "", location.pathname + location.search + "#/");
+        }
+        route();
+      });
   </script>
   <script src="propuesta-pdf.js?v=20261112a"></script>
   <script src="inteligencia/core.js?v=20261123c"></script>
